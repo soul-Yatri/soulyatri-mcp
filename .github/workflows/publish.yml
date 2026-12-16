@@ -1,0 +1,23 @@
+name: Publish remote MCP
+on: workflow_dispatch
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository_owner == 'soul-Yatri'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - run: node verify.mjs
+      - name: Validate and publish using short-lived GitHub identity
+        run: |
+          curl -fsSL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.33/mcp-publisher_linux_amd64.tar.gz -o publisher.tar.gz
+          echo '826bc9bcb14468966d32860c3009b1f47457ada2a07315d33e7a48efebb423d2  publisher.tar.gz' | sha256sum -c -
+          tar xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

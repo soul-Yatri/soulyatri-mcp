@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.soul-yatri/soulyatri-mcp",
+  "title": "Soul Yatri",
+  "description": "Vedic astrology charts, kundali matching, daily panchang, numerology and reflective tarot.",
+  "version": "0.1.0",
+  "websiteUrl": "https://mcp.soulyatri.com/docs",
+  "repository": {"url":"https://github.com/soul-Yatri/soulyatri-mcp","source":"github"},
+  "remotes": [{"type":"streamable-http","url":"https://mcp.soulyatri.com/mcp"}]
+}

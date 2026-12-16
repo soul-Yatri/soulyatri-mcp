@@ -1,0 +1,16 @@
+{
+  "name": "soul-yatri-connectors",
+  "owner": {
+    "name": "Soul Yatri"
+  },
+  "plugins": [
+    {
+      "name": "soul-yatri",
+      "source": "./plugins/soul-yatri",
+      "description": "Connect to the hosted Soul Yatri astrology tools using OAuth."
+    }
+  ],
+  "metadata": {
+    "description": "Remote MCP connectors maintained by Soul Yatri."
+  }
+}

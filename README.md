@@ -1,0 +1,52 @@
+# Soul Yatri MCP
+
+Connect your assistant to Soul Yatri for Vedic birth charts, kundali matching, daily panchang, numerology and reflective tarot. This repository contains installable client configurations and a Claude Code plugin. The hosted service runs separately.
+
+**Remote URL** — `https://mcp.soulyatri.com/mcp`  
+**Transport** — Streamable HTTP with OAuth sign-in  
+[Documentation](https://mcp.soulyatri.com/docs) · [Tool catalog](https://mcp.soulyatri.com/manifest.json) · [Privacy](https://www.soulyatri.com/privacy) · [Terms](https://www.soulyatri.com/terms)
+
+## Connect
+
+Choose one method. Sign in on Soul Yatri when prompted and review the requested permissions. A sleeping server may take a minute to respond. Opening the MCP URL in a browser is not a connection test.
+
+| Client | Setup |
+| --- | --- |
+| Claude web or desktop | Add a custom connector in Settings → Connectors and paste the remote URL. |
+| ChatGPT | Where developer mode is available, create a custom app with the remote URL and OAuth. |
+| VS Code | Merge [servers](clients/vscode.json) into `.vscode/mcp.json`. |
+| Cursor | Merge [mcpServers](clients/cursor.json) into `.cursor/mcp.json`. |
+| Gemini CLI | Merge [mcpServers](clients/gemini.json) into `~/.gemini/settings.json`. |
+| Codex | Add [this table](clients/codex.toml) to `~/.codex/config.toml`, then run `codex mcp login soul-yatri`. |
+| Other clients | Use the remote URL in a client supporting Streamable HTTP and OAuth with dynamic client registration. |
+
+### Claude Code plugin
+
+Run these commands inside Claude Code.
+
+```text
+/plugin marketplace add soul-Yatri/soulyatri-mcp
+/plugin install soul-yatri@soul-yatri-connectors
+/reload-plugins
+/mcp
+```
+
+Alternatively, register the server directly from a terminal.
+
+```sh
+claude mcp add --transport http soul-yatri https://mcp.soulyatri.com/mcp
+```
+
+## Try it
+
+- “Explain today's panchang for Mumbai in plain Hindi.”
+- “Give me a reflective three-card tarot reading about starting a creative project.”
+- “List the inputs for a birth chart before asking me for any personal data.”
+
+## Privacy and account actions
+
+Only share birth details with consent. Your assistant provider may process messages and tool inputs. Review any request to save a profile, write a journal entry, book a session or initiate a payment. Some features require a subscription or separate payment. Astrology and tarot are for reflection. Seek qualified care for health concerns.
+
+## Verify the connection
+
+With Node.js 22 or later, run `node verify.mjs` for a one-time check of the configs, service health, advertised tools and OAuth challenge. It uses no credentials and performs no account actions. Directory reviews and individual client availability are independent of this distribution.
