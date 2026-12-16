@@ -60,3 +60,18 @@ for(const key of ['websiteURL','supportURL','privacyPolicyURL','termsOfServiceUR
 assert.equal(openai.review.test_cases.positive.length,5)
 for(const entry of openai.review.test_cases.positive) assert.ok(names.has(entry.tools_triggered))
 assert.ok(openai.review.test_cases.negative.length>=3)
+
+const sources = read('public-sources.json')
+const readme = readFileSync('README.md', 'utf8')
+assert.equal(Object.keys(sources).length, 8)
+for (const [name, link] of Object.entries(sources)) {
+  assert.ok(names.has(name), name)
+  assert.match(link, /^https:\/\/www\.soulyatri\.com\/[a-z-]+$/)
+  assert.ok(readme.includes('](' + link + ')'), name)
+}
+const sample = read('examples/ujjain.json')
+assert.equal(sample.timezone, 'Asia/Kolkata')
+assert.equal(sample.nodeKind, 'TRUE_NODE')
+assert.equal(new Date(sample.dateOfBirth + 'T' + sample.timeOfBirth + ':00+05:30').toISOString(), '2000-01-01T06:30:00.000Z')
+assert.deepEqual([sample.geoLat, sample.geoLng], [23.1765, 75.7885])
+console.log('Verified the public source map and fictional Ujjain input')

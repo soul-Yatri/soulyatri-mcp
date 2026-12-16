@@ -1,0 +1,11 @@
+{
+  "name": "Ujjain example",
+  "relation": "other",
+  "dateOfBirth": "2000-01-01",
+  "timeOfBirth": "12:00",
+  "placeOfBirth": "Ujjain, India",
+  "geoLat": 23.1765,
+  "geoLng": 75.7885,
+  "timezone": "Asia/Kolkata",
+  "nodeKind": "TRUE_NODE"
+}

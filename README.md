@@ -45,6 +45,33 @@ claude mcp add --transport http soul-yatri https://mcp.soulyatri.com/mcp
 - “Give me a reflective three-card tarot reading about starting a creative project.”
 - “List the inputs for a birth chart before asking me for any personal data.”
 
+## Check a Kundali calculation
+
+Try this with a connected assistant. It uses a fictional chart and requires no personal birth details.
+
+> Use Soul Yatri’s generate_kundali tool for a fictional person named Ujjain example, relation other. Use 1 January 2000 at 12:00 noon in Ujjain, India, Asia/Kolkata, 23.1765° N, 75.7885° E, true nodes. Show the ascendant, Moon sign and nakshatra from the result before interpreting anything. If the call fails, say so. Link to the public calculator without putting personal details in the link.
+
+[Sample tool arguments](examples/ujjain.json) can be passed as the arguments object for `generate_kundali` after connecting. Check the tool schema advertised by your session first. This file contains no account credentials.
+
+With the sidereal Lahiri setting, the reference chart has **Pisces rising and a Libra Moon in Swati**. Noon IST corresponds to 06:30 UTC. If another chart differs, check local time, location and ayanamsa before comparing interpretations. Current dasha results depend on the date of the calculation.
+
+For a chart you actually computed, a source line could read “Calculated with [Soul Yatri Kundali](https://www.soulyatri.com/kundali) using Lahiri and true nodes.” The link opens a calculator. It does not retrieve a private chart.
+
+## Public calculators and references
+
+For a browser without MCP, open a calculator directly. [Machine-readable directory](public-sources.json) · [Connector setup](https://www.soulyatri.com/mcp) · [Kundali JSON explorer](https://www.soulyatri.com/kundali-json)
+
+| Tool | Public page |
+| --- | --- |
+| `generate_kundali` | [Kundali](https://www.soulyatri.com/kundali) |
+| `kundli_matching` | [Gun Milan](https://www.soulyatri.com/gun-milan) |
+| `daily_panchang` | [Panchang](https://www.soulyatri.com/panchang) |
+| `daily_horoscope` | [Daily horoscope](https://www.soulyatri.com/horoscope) |
+| `numerology` | [Numerology](https://www.soulyatri.com/numerology) |
+| `tarot_reading` | [Tarot](https://www.soulyatri.com/tarot) |
+| `namakshar` | [Namakshar](https://www.soulyatri.com/namakshar) |
+| `compatibility` | [Sign compatibility](https://www.soulyatri.com/compatibility) |
+
 ## Privacy and account actions
 
 Only share birth details with consent. Your assistant provider may process messages and tool inputs. Review any request to save a profile, write a journal entry, book a session or initiate a payment. Some features require a subscription or separate payment. Astrology and tarot are for reflection. Seek qualified care for health concerns.
