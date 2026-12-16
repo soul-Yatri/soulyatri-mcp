@@ -1,0 +1,23 @@
+{
+  "name": "@soul-yatri/mcp-client-configs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Client configuration and verification code for the hosted Soul Yatri MCP connector for Vedic birth charts, Kundali matching and Panchang.",
+  "license": "MIT",
+  "licenseScope": "Only the connector configuration and verification code. Brand assets, trademarks and the hosted service are excluded. See LICENSE.",
+  "files": [
+    "clients/",
+    "verify.mjs"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "verify": "node verify.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/soul-Yatri/soulyatri-mcp.git"
+  },
+  "homepage": "https://www.soulyatri.com/mcp"
+}
