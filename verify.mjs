@@ -48,3 +48,13 @@ assert.deepEqual(remote.extensions['com.openai'].auth,{
   tokenUrl:auth.token_endpoint,registrationUrl:auth.registration_endpoint
 })
 console.log('OpenAI OAuth settings match the live discovery document.')
+const openai = read(folder+'/plugin.json').extensions['com.openai']
+assert.ok(openai.interface.shortDescription.length<=30)
+for(const key of ['websiteURL','supportURL','privacyPolicyURL','termsOfServiceURL']){
+  const link = new URL(openai.interface[key])
+  assert.equal(link.protocol,'https:')
+  assert.ok(['mcp.soulyatri.com','www.soulyatri.com'].includes(link.hostname))
+}
+assert.equal(openai.review.test_cases.positive.length,5)
+for(const entry of openai.review.test_cases.positive) assert.ok(names.has(entry.tools_triggered))
+assert.ok(openai.review.test_cases.negative.length>=3)

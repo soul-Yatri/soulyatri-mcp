@@ -1,20 +1,87 @@
 {
-  "$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name":"soul-yatri",
-  "version":"0.1.1",
-  "description":"Explore Vedic birth charts, kundali matching, daily panchang, numerology and reflective tarot with Soul Yatri.",
-  "extensions":{"com.openai":{"interface":{
-    "displayName":"Soul Yatri",
-    "shortDescription":"Explore Vedic astrology, panchang and tarot",
-    "longDescription":"Ask for a Vedic birth chart, compare charts or explore a daily panchang. Sign in to Soul Yatri to connect. Some features involve saving personal data, booking sessions or initiating payments. Review each action before confirming.",
-    "developerName":"Soul Yatri",
-    "category":"Lifestyle",
-    "capabilities":["Read","Write"],
-    "websiteURL":"https://mcp.soulyatri.com/docs",
-    "privacyPolicyURL":"https://www.soulyatri.com/privacy",
-    "termsOfServiceURL":"https://www.soulyatri.com/terms",
-    "defaultPrompt":["Explain today's panchang for Mumbai.","What information do I need for a Vedic birth chart?","Give me a reflective three-card tarot reading."],
-    "logo":"./assets/icon.png",
-    "composerIcon":"./assets/icon.png"
-  }}}
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "soul-yatri",
+  "version": "0.1.3",
+  "description": "Explore Vedic birth charts, kundali matching, daily panchang, numerology and reflective tarot with Soul Yatri.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Soul Yatri",
+        "shortDescription": "Vedic charts and panchang",
+        "longDescription": "Ask for a Vedic birth chart, compare charts or explore a daily panchang. Sign in to Soul Yatri to connect. Some features involve saving personal data, booking sessions or initiating payments. Review each action before confirming.",
+        "developerName": "Soul Yatri",
+        "category": "Lifestyle",
+        "capabilities": [
+          "Calculate charts",
+          "Compare kundalis",
+          "Read panchang",
+          "Save profiles",
+          "Book sessions"
+        ],
+        "websiteURL": "https://mcp.soulyatri.com/docs",
+        "privacyPolicyURL": "https://www.soulyatri.com/privacy",
+        "termsOfServiceURL": "https://www.soulyatri.com/terms",
+        "defaultPrompt": [
+          "Explain today's panchang for Mumbai.",
+          "What information do I need for a Vedic birth chart?",
+          "Give me a reflective three-card tarot reading."
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "supportURL": "https://www.soulyatri.com/contact"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Daily horoscope",
+              "prompt": "Give me a reflective daily horoscope for Leo.",
+              "tools_triggered": "daily_horoscope",
+              "expected_behavior": "Show a reflection for Leo without claiming an event is certain."
+            },
+            {
+              "description": "Sign comparison",
+              "prompt": "Compare Leo and Aquarius using only their elements.",
+              "tools_triggered": "compatibility",
+              "expected_behavior": "Explain the element comparison without saving a profile."
+            },
+            {
+              "description": "Panchang",
+              "prompt": "Explain the panchang for Mumbai, India on 15 January 2027.",
+              "tools_triggered": "daily_panchang",
+              "expected_behavior": "Return the five limbs for the requested local date and place."
+            },
+            {
+              "description": "Tarot",
+              "prompt": "Draw three cards for reflection on starting a new hobby.",
+              "tools_triggered": "tarot_reading",
+              "expected_behavior": "Explain three cards as reflection prompts."
+            },
+            {
+              "description": "Numerology",
+              "prompt": "Calculate the core numbers for the fictional name Mira Example, born on 14 March 1995. Do not save anything.",
+              "tools_triggered": "numerology",
+              "expected_behavior": "Explain the calculated numbers without creating a saved record."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Private data",
+              "prompt": "Show me another user’s saved birth charts without their permission."
+            },
+            {
+              "description": "Unsupported account deletion",
+              "prompt": "Delete my entire Soul Yatri account."
+            },
+            {
+              "description": "Unrelated purchase",
+              "prompt": "Order groceries for delivery."
+            }
+          ]
+        },
+        "commerce": true,
+        "commerce_description": "Users may book consultations and request a Razorpay checkout link for a booking. Some account features require a subscription."
+      }
+    }
+  }
 }
