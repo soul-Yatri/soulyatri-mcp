@@ -1,0 +1,10 @@
+{
+  "name": "soul-yatri",
+  "version": "0.1.4",
+  "description": "Explore Vedic birth charts, kundali matching, panchang, numerology and tarot with Soul Yatri.",
+  "mcpServers": {
+    "soul-yatri": {
+      "httpUrl": "https://mcp.soulyatri.com/mcp"
+    }
+  }
+}

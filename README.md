@@ -18,7 +18,7 @@ Choose one method. Sign in on Soul Yatri when prompted and review the requested 
 | ChatGPT | Where developer mode is available, create a custom app with the remote URL and OAuth. |
 | VS Code | Merge [servers](clients/vscode.json) into `.vscode/mcp.json`. |
 | Cursor | Merge [mcpServers](clients/cursor.json) into `.cursor/mcp.json`. |
-| Gemini CLI | Merge [mcpServers](clients/gemini.json) into `~/.gemini/settings.json`. |
+| Gemini CLI | Run `gemini extensions install https://github.com/soul-Yatri/soulyatri-mcp --ref main` or merge [mcpServers](clients/gemini.json) into `~/.gemini/settings.json`. |
 | Codex | Add [this table](clients/codex.toml) to `~/.codex/config.toml`, then run `codex mcp login soul-yatri`. |
 | Other clients | Use the remote URL in a client supporting Streamable HTTP and OAuth with dynamic client registration. |
 

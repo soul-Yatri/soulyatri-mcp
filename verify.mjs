@@ -8,6 +8,8 @@ assert.equal(read('clients/vscode.json').servers['soul-yatri'].url,url)
 assert.equal(read('clients/cursor.json').mcpServers['soul-yatri'].url,url)
 assert.equal(read('clients/gemini.json').mcpServers['soul-yatri'].httpUrl,url)
 assert.ok(readFileSync('clients/codex.toml','utf8').includes('url = "'+url+'"'))
+assert.deepEqual(read('gemini-extension.json').mcpServers,read('clients/gemini.json').mcpServers)
+assert.equal(read('gemini-extension.json').name,'soul-yatri')
 const plugin = read('.claude-plugin/marketplace.json').plugins[0]
 assert.equal(read(plugin.source+'/.claude-plugin/plugin.json').name,plugin.name)
 assert.equal(read(plugin.source+'/.mcp.json')[plugin.name].url,url)
