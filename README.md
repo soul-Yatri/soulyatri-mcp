@@ -50,3 +50,14 @@ Only share birth details with consent. Your assistant provider may process messa
 ## Verify the connection
 
 With Node.js 22 or later, run `node verify.mjs` for a one-time check of the configs, service health, advertised tools and OAuth challenge. It uses no credentials and performs no account actions. Directory reviews and individual client availability are independent of this distribution.
+
+### Codex marketplace
+
+As an alternative to the direct Codex config, install the plugin with the CLI.
+
+```sh
+codex plugin marketplace add soul-Yatri/soulyatri-mcp
+codex plugin add soul-yatri@soul-yatri-connectors
+```
+
+The OpenAI ZIP in Releases includes the [OpenAI OAuth extension](https://developers.openai.com/plugins/build/plugins#oauth-configuration-reference) for dynamic client registration. Strict generic MCP manifest validators may reject that vendor-specific field. This package has not been reviewed by the ChatGPT directory.

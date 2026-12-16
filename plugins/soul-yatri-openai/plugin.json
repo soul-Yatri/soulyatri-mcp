@@ -1,0 +1,20 @@
+{
+  "$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name":"soul-yatri",
+  "version":"0.1.1",
+  "description":"Explore Vedic birth charts, kundali matching, daily panchang, numerology and reflective tarot with Soul Yatri.",
+  "extensions":{"com.openai":{"interface":{
+    "displayName":"Soul Yatri",
+    "shortDescription":"Explore Vedic astrology, panchang and tarot",
+    "longDescription":"Ask for a Vedic birth chart, compare charts or explore a daily panchang. Sign in to Soul Yatri to connect. Some features involve saving personal data, booking sessions or initiating payments. Review each action before confirming.",
+    "developerName":"Soul Yatri",
+    "category":"Lifestyle",
+    "capabilities":["Read","Write"],
+    "websiteURL":"https://mcp.soulyatri.com/docs",
+    "privacyPolicyURL":"https://www.soulyatri.com/privacy",
+    "termsOfServiceURL":"https://www.soulyatri.com/terms",
+    "defaultPrompt":["Explain today's panchang for Mumbai.","What information do I need for a Vedic birth chart?","Give me a reflective three-card tarot reading."],
+    "logo":"./assets/icon.png",
+    "composerIcon":"./assets/icon.png"
+  }}}
+}

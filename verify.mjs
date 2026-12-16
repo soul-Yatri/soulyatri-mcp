@@ -37,3 +37,14 @@ assert.equal(r.status,401)
 assert.ok(r.headers.get('www-authenticate')?.includes('resource_metadata="'+origin+'/.well-known/oauth-protected-resource"'))
 assert.equal((await r.json()).id,1)
 console.log('Client configs, discovery and OAuth challenge passed. Advertised tools:',names.size)
+const listing = read('.agents/plugins/marketplace.json').plugins[0]
+const folder = listing.source.path
+assert.equal(read(folder+'/plugin.json').name,listing.name)
+const remote = read(folder+'/mcp.json').mcpServers[listing.name]
+assert.equal(remote.url,url)
+assert.equal(remote.type,'streamable-http')
+assert.deepEqual(remote.extensions['com.openai'].auth,{
+  type:'oauth',client:{mode:'dcr'},authorizationUrl:auth.authorization_endpoint,
+  tokenUrl:auth.token_endpoint,registrationUrl:auth.registration_endpoint
+})
+console.log('OpenAI OAuth settings match the live discovery document.')

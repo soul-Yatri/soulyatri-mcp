@@ -1,0 +1,14 @@
+{
+  "$schema":"https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers":{"soul-yatri":{
+    "type":"streamable-http",
+    "url":"https://mcp.soulyatri.com/mcp",
+    "extensions":{"com.openai":{"auth":{
+      "type":"oauth",
+      "authorizationUrl":"https://mcp.soulyatri.com/oauth/authorize",
+      "tokenUrl":"https://mcp.soulyatri.com/oauth/token",
+      "registrationUrl":"https://mcp.soulyatri.com/oauth/register",
+      "client":{"mode":"dcr"}
+    }}}
+  }}
+}
