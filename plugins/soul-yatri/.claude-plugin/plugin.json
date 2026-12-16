@@ -4,5 +4,7 @@
   "description": "Vedic charts, matching, panchang and tarot via Soul Yatri.",
   "author": {
     "name": "Soul Yatri"
-  }
+  },
+  "privacyPolicyUrl": "https://www.soulyatri.com/privacy",
+  "license": "MIT"
 }
