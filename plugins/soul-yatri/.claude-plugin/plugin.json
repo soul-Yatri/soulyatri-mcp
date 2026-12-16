@@ -1,10 +1,23 @@
 {
   "name": "soul-yatri",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Vedic charts, matching, panchang and tarot via Soul Yatri.",
   "author": {
     "name": "Soul Yatri"
   },
   "privacyPolicyUrl": "https://www.soulyatri.com/privacy",
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://www.soulyatri.com",
+  "repository": "https://github.com/soul-Yatri/soulyatri-mcp",
+  "supportUrl": "https://www.soulyatri.com/contact",
+  "documentationUrl": "https://mcp.soulyatri.com/docs",
+  "termsOfServiceUrl": "https://www.soulyatri.com/terms",
+  "keywords": [
+    "vedic-astrology",
+    "kundali",
+    "panchang",
+    "tarot",
+    "numerology",
+    "jyotish"
+  ]
 }

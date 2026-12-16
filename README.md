@@ -1,6 +1,8 @@
 # Soul Yatri MCP
 
-Connect your assistant to Soul Yatri for Vedic birth charts, kundali matching, daily panchang, numerology and reflective tarot. This repository contains installable client configurations and a Claude Code plugin. The hosted service runs separately.
+Connect your assistant to Soul Yatri for Vedic birth charts, kundali matching, daily panchang, numerology and reflective tarot. [Muse connector listing](https://musedirectory.ai/connector/soul-yatri) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.soul-Yatri%2Fsoulyatri-mcp/versions/latest)
+
+This repository contains installable client configurations and a Claude Code plugin. The hosted service runs separately.
 
 **Remote URL** — `https://mcp.soulyatri.com/mcp`  
 **Transport** — Streamable HTTP with OAuth sign-in  
