@@ -1,0 +1,93 @@
+{
+  "source": {
+    "title": "Soul Yatri Jyotish",
+    "url": "https://github.com/soul-Yatri/soulyatri-mcp/blob/main/examples/ujjain.md",
+    "original": "https://www.soulyatri.com/research/chart-settings.json"
+  },
+  "date": "2000-01-01",
+  "city": "Ujjain",
+  "lat": 23.1765,
+  "lon": 75.7885,
+  "engine": "Swiss Ephemeris 2.10.03",
+  "units": "Absolute longitude in degrees from 0 Aries in the specified zodiac",
+  "rows": [
+    {
+      "id": "reference",
+      "inputTime": "12:00",
+      "offsetMinutes": 330,
+      "utc": "06:30",
+      "zodiac": "Lahiri",
+      "node": "True",
+      "degrees": {
+        "Ascendant": 340.85457936,
+        "Moon": 196.71168769,
+        "Rahu": 100.11188956
+      }
+    },
+    {
+      "id": "five-minutes",
+      "inputTime": "12:05",
+      "offsetMinutes": 330,
+      "utc": "06:35",
+      "zodiac": "Lahiri",
+      "node": "True",
+      "degrees": {
+        "Ascendant": 342.52808997,
+        "Moon": 196.75355036,
+        "Rahu": 100.11170847
+      }
+    },
+    {
+      "id": "utc",
+      "inputTime": "12:00",
+      "offsetMinutes": 0,
+      "utc": "12:00",
+      "zodiac": "Lahiri",
+      "node": "True",
+      "degrees": {
+        "Ascendant": 72.44913639,
+        "Moon": 199.47055295,
+        "Rahu": 100.09967293
+      }
+    },
+    {
+      "id": "tropical",
+      "inputTime": "12:00",
+      "offsetMinutes": 330,
+      "utc": "06:30",
+      "zodiac": "Tropical",
+      "node": "True",
+      "degrees": {
+        "Ascendant": 4.70779287,
+        "Moon": 220.5649012,
+        "Rahu": 123.96510306
+      }
+    },
+    {
+      "id": "raman",
+      "inputTime": "12:00",
+      "offsetMinutes": 330,
+      "utc": "06:30",
+      "zodiac": "Raman",
+      "node": "True",
+      "degrees": {
+        "Ascendant": 342.30088067,
+        "Moon": 198.157989,
+        "Rahu": 101.55819087
+      }
+    },
+    {
+      "id": "mean",
+      "inputTime": "12:00",
+      "offsetMinutes": 330,
+      "utc": "06:30",
+      "zodiac": "Lahiri",
+      "node": "Mean",
+      "degrees": {
+        "Ascendant": 340.85457936,
+        "Moon": 196.71168769,
+        "Rahu": 101.19956757
+      }
+    }
+  ]
+}

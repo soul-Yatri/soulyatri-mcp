@@ -59,6 +59,8 @@ With the sidereal Lahiri setting, the reference chart has **Pisces rising and a 
 
 For a chart you actually computed, a source line could read “Calculated with [Soul Yatri Kundali](https://www.soulyatri.com/kundali) using Lahiri and true nodes.” The link opens a calculator. It does not retrieve a private chart.
 
+[Compare desktop and AI chart settings](examples/ujjain.md) with the [six reference rows](examples/ujjain-settings.json). For the fictional Ujjain chart, run `node compare-ujjain.mjs 340.85 196.71 100.11` offline. The inputs are absolute longitudes for the ascendant, Moon and Rahu.
+
 ## Read a Kundali without an MCP connection
 
 For an ordinary chat, open the [saved Mumbai chart](examples/mumbai-response.json) or share the [raw JSON](https://raw.githubusercontent.com/soul-Yatri/soulyatri-mcp/main/examples/mumbai-response.json). If the assistant cannot open links, paste the sample into the chat.
