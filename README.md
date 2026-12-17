@@ -67,6 +67,8 @@ For an ordinary chat, open the [saved Mumbai chart](examples/mumbai-response.jso
 
 The fictional [Mumbai request](examples/mumbai-request.json) is for 15 August 1995 at 18:30 IST. It has Capricorn rising and a Pisces Moon in house 3, Revati pada 4. This file contains the ascendant and nine planets. For dasha dates, use the [full chart](examples/mumbai-full.json). The [worked example](examples/mumbai.md) compares the Moon in all 16 divisions and traces three nested Vimshottari periods. Run `node read-example.mjs D9` to extract just the Navamsa offline.
 
+[Calculate D9 from D1 longitudes](examples/navamsa.md) or [compare all nine planets across 16 charts](examples/mumbai-vargas.csv).
+
 ### Calculate with the public HTTP API
 
 An HTTP client can use the [request guide and 17 section names](examples/kundali-api.json) or [OpenAPI schema](https://www.soulyatri.com/kundali-json.openapi.json). The JSON request format differs from the signed-in MCP tool arguments above. Run this from the repository root using the public sample.

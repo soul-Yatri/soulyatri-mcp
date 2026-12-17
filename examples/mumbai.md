@@ -39,6 +39,8 @@ Read `dashas.vimshottari.periods` in the full export. Select the period whose st
 
 The readable file includes three Vimshottari levels. A requested event window or a personal prediction cannot be inferred from these dates alone.
 
+[Calculate D9 from D1 longitudes](navamsa.md) or [compare all nine planets across 16 charts](mumbai-vargas.csv).
+
 ## Inspect the source offline
 
 With Node.js 22 or later, run these commands from the repository root. Each prints JSON for this example. The first lists all section, chart and dasha keys.
