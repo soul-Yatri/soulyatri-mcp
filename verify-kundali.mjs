@@ -34,6 +34,46 @@ function check(chart) {
 check(saved)
 console.log('Saved example verified: Capricorn rising, Moon in Pisces, Revati pada 4, house 3.')
 
+const full = read('mumbai-full')
+const worked = readFileSync(new URL('./examples/mumbai.md', import.meta.url), 'utf8')
+assert.deepEqual(full.planets, saved.planets)
+assert.deepEqual(full.ascendant, saved.ascendant)
+assert.deepEqual(full.about.citation, saved.about.citation)
+assert.deepEqual(Object.keys(full).sort(), ['about', 'birthDetails', ...Object.keys(guide.sections)].sort())
+assert.equal(Object.keys(guide.sections).length, 17)
+for (const [field, value] of Object.entries(sample)) {
+  if (field !== 'sections') assert.equal(full.birthDetails[field], value)
+}
+assert.equal(full.birthDetails.raw.nodeKind, 'TRUE_NODE')
+assert.equal(full.birthDetails.ayanamsa, 'LAHIRI')
+assert.equal(Object.keys(full.divisionalCharts).length, 16)
+assert.equal(Object.keys(full.dashas).length, 6)
+const zodiac = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo',
+  'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces']
+for (const [code, division] of Object.entries(full.divisionalCharts)) {
+  const offset = zodiac.indexOf(division.ascendant)
+  assert.ok(offset >= 0)
+  assert.equal(division.planets.length, 9)
+  for (const p of division.planets) {
+    const sign = zodiac.indexOf(p.sign)
+    assert.ok(sign >= 0)
+    assert.equal(p.houseFromVargaLagna, (sign - offset + 12) % 12 + 1)
+  }
+  const moon = division.planets.find(p => p.planet === 'Moon')
+  assert.ok(worked.includes(`| ${code} | ${division.ascendant} | ${moon.sign} | ${moon.degree} | ${moon.houseFromVargaLagna} |`))
+}
+const when = Date.parse('2026-12-17T00:00:00Z')
+let periods = full.dashas.vimshottari.periods
+for (const lord of ['Sun', 'Saturn', 'Venus']) {
+  const matches = periods.filter(p => Date.parse(p.start) <= when && when < Date.parse(p.end))
+  assert.equal(matches.length, 1)
+  const match = matches[0]
+  assert.equal(match.lord, lord)
+  assert.ok(worked.includes(`| ${lord} | ${match.start} | ${match.end} |`))
+  periods = match.sub
+}
+console.log('Verified 17 sections, 16 charts, 144 whole-sign house counts and three dated Vimshottari levels.')
+
 if (process.argv.includes('--live')) {
   const request = async options => {
     const response = await fetch(endpoint, { ...options, redirect: 'error', signal: AbortSignal.timeout(45000) })

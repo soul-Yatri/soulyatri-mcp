@@ -8,6 +8,8 @@ This repository contains installable client configurations and a Claude Code plu
 **Transport** — Streamable HTTP with OAuth sign-in  
 [Documentation](https://mcp.soulyatri.com/docs) · [Tool catalog](https://mcp.soulyatri.com/manifest.json) · [Privacy](https://www.soulyatri.com/privacy) · [Terms](https://www.soulyatri.com/terms)
 
+[Explore a fictional Kundali](examples/mumbai.md) · [Full chart JSON](examples/mumbai-full.json) · [17 calculation sections](examples/kundali-api.json)
+
 ## Connect
 
 Choose one method. Sign in on Soul Yatri when prompted and review the requested permissions. A sleeping server may take a minute to respond. Opening the MCP URL in a browser is not a connection test.
@@ -63,7 +65,7 @@ For an ordinary chat, open the [saved Mumbai chart](examples/mumbai-response.jso
 
 > Read only the supplied chart. Which sign is rising? Find the Moon in the planets array. Report its sign, house, nakshatra and pada. Quote the fields behind your answer and identify the source in about.citation. Does this file contain dasha dates?
 
-The fictional [Mumbai request](examples/mumbai-request.json) is for 15 August 1995 at 18:30 IST. It has Capricorn rising and a Pisces Moon in house 3, Revati pada 4. This file contains the ascendant and nine planets. To look up dasha periods, request the `dashas` section separately.
+The fictional [Mumbai request](examples/mumbai-request.json) is for 15 August 1995 at 18:30 IST. It has Capricorn rising and a Pisces Moon in house 3, Revati pada 4. This file contains the ascendant and nine planets. For dasha dates, use the [full chart](examples/mumbai-full.json). The [worked example](examples/mumbai.md) compares the Moon in all 16 divisions and traces three nested Vimshottari periods. Run `node read-example.mjs D9` to extract just the Navamsa offline.
 
 ### Calculate with the public HTTP API
 
