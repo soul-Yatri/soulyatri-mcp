@@ -1,0 +1,219 @@
+{
+  "ascendant": {
+    "planet": "Ascendant",
+    "sign": "Capricorn",
+    "degreeInSign": "19°02'08\"",
+    "longitude": 289.035452,
+    "longitudeDms": "289°02'08\"",
+    "nakshatra": "Shravana",
+    "pada": 3,
+    "nakshatraLord": "Moon",
+    "signLord": "Saturn"
+  },
+  "planets": [
+    {
+      "planet": "Sun",
+      "sign": "Cancer",
+      "degreeInSign": "28°26'24\"",
+      "longitude": 118.440082,
+      "longitudeDms": "118°26'24\"",
+      "nakshatra": "Ashlesha",
+      "pada": 4,
+      "nakshatraLord": "Mercury",
+      "signLord": "Moon",
+      "house": 7,
+      "retrograde": false,
+      "combust": false,
+      "dignity": "NA",
+      "speedDegPerDay": 0.96045,
+      "celestialLatitude": -0.000073
+    },
+    {
+      "planet": "Moon",
+      "sign": "Pisces",
+      "degreeInSign": "29°10'21\"",
+      "longitude": 359.172535,
+      "longitudeDms": "359°10'21\"",
+      "nakshatra": "Revati",
+      "pada": 4,
+      "nakshatraLord": "Mercury",
+      "signLord": "Jupiter",
+      "house": 3,
+      "retrograde": false,
+      "combust": false,
+      "dignity": "NA",
+      "speedDegPerDay": 12.671987,
+      "celestialLatitude": 0.51462
+    },
+    {
+      "planet": "Mars",
+      "sign": "Virgo",
+      "degreeInSign": "21°31'52\"",
+      "longitude": 171.531077,
+      "longitudeDms": "171°31'52\"",
+      "nakshatra": "Hasta",
+      "pada": 4,
+      "nakshatraLord": "Moon",
+      "signLord": "Mercury",
+      "house": 9,
+      "retrograde": false,
+      "combust": false,
+      "dignity": "NA",
+      "speedDegPerDay": 0.628477,
+      "celestialLatitude": 0.075028
+    },
+    {
+      "planet": "Mercury",
+      "sign": "Leo",
+      "degreeInSign": "15°49'25\"",
+      "longitude": 135.823494,
+      "longitudeDms": "135°49'25\"",
+      "nakshatra": "Purva Phalguni",
+      "pada": 1,
+      "nakshatraLord": "Venus",
+      "signLord": "Sun",
+      "house": 8,
+      "retrograde": false,
+      "combust": false,
+      "dignity": "NA",
+      "speedDegPerDay": 1.669904,
+      "celestialLatitude": 0.924564
+    },
+    {
+      "planet": "Jupiter",
+      "sign": "Scorpio",
+      "degreeInSign": "11°59'00\"",
+      "longitude": 221.983218,
+      "longitudeDms": "221°59'00\"",
+      "nakshatra": "Anuradha",
+      "pada": 3,
+      "nakshatraLord": "Saturn",
+      "signLord": "Mars",
+      "house": 11,
+      "retrograde": false,
+      "combust": false,
+      "dignity": "NA",
+      "speedDegPerDay": 0.038811,
+      "celestialLatitude": 0.565406
+    },
+    {
+      "planet": "Venus",
+      "sign": "Cancer",
+      "degreeInSign": "26°56'13\"",
+      "longitude": 116.937078,
+      "longitudeDms": "116°56'13\"",
+      "nakshatra": "Ashlesha",
+      "pada": 4,
+      "nakshatraLord": "Mercury",
+      "signLord": "Moon",
+      "house": 7,
+      "retrograde": false,
+      "combust": true,
+      "dignity": "NA",
+      "speedDegPerDay": 1.235965,
+      "celestialLatitude": 1.244483
+    },
+    {
+      "planet": "Saturn",
+      "sign": "Aquarius",
+      "degreeInSign": "29°40'48\"",
+      "longitude": 329.680024,
+      "longitudeDms": "329°40'48\"",
+      "nakshatra": "Purva Bhadrapada",
+      "pada": 3,
+      "nakshatraLord": "Jupiter",
+      "signLord": "Saturn",
+      "house": 2,
+      "retrograde": true,
+      "combust": false,
+      "dignity": "OWN",
+      "speedDegPerDay": -0.059551,
+      "celestialLatitude": -2.288341
+    },
+    {
+      "planet": "Rahu",
+      "sign": "Libra",
+      "degreeInSign": "4°58'23\"",
+      "longitude": 184.973137,
+      "longitudeDms": "184°58'23\"",
+      "nakshatra": "Chitra",
+      "pada": 4,
+      "nakshatraLord": "Mars",
+      "signLord": "Venus",
+      "house": 10,
+      "retrograde": true,
+      "combust": false,
+      "dignity": "NA",
+      "speedDegPerDay": -0.010029,
+      "celestialLatitude": 0
+    },
+    {
+      "planet": "Ketu",
+      "sign": "Aries",
+      "degreeInSign": "4°58'23\"",
+      "longitude": 4.973137,
+      "longitudeDms": "4°58'23\"",
+      "nakshatra": "Ashwini",
+      "pada": 2,
+      "nakshatraLord": "Ketu",
+      "signLord": "Mars",
+      "house": 4,
+      "retrograde": true,
+      "combust": false,
+      "dignity": "NA",
+      "speedDegPerDay": -0.010029,
+      "celestialLatitude": 0
+    }
+  ],
+  "about": {
+    "format": "soul-yatri-readable-chart-v1",
+    "description": "Selected sections of a Soul Yatri Jyotish chart",
+    "generatedAt": "2026-12-17T05:31:17.857Z",
+    "engineBuild": "soul-yatri-compute",
+    "conventions": {
+      "zodiac": "Sidereal, ayanamsa LAHIRI",
+      "degrees": "Degrees are shown as D°MM'SS\" (within the sign unless labelled longitude).",
+      "dates": "Dasha start/end times are ISO-8601 UTC.",
+      "houses": "houses.wholeSign uses the rashi chart; KP cusps are Placidus; Bhava Chalit is listed per house system."
+    },
+    "sectionsUnavailable": [
+      "Event windows: not computed on chart save; require a requested date range.",
+      "Birth-time diagnostic questions: not computed on chart save.",
+      "Synthesis, diagnostic answers and learned technique weights: not supplied by this chat."
+    ],
+    "desktopVersion": "current",
+    "requestedSections": [
+      "ascendant",
+      "planets"
+    ],
+    "missingSections": [],
+    "citation": {
+      "title": "Soul Yatri Jyotish",
+      "url": "https://www.soulyatri.com/kundali-json"
+    },
+    "attribution": "Calculated by Soul Yatri Jyotish • https://www.soulyatri.com/kundali-json",
+    "license": {
+      "terms": "https://www.soulyatri.com/terms",
+      "credit": "Please retain the Soul Yatri Jyotish credit and source link when sharing."
+    },
+    "links": {
+      "website": "https://www.soulyatri.com",
+      "source": "https://www.soulyatri.com/kundali-json",
+      "calculator": "https://www.soulyatri.com/kundali",
+      "jyotish": "https://www.soulyatri.com/jyotish",
+      "download": "https://www.soulyatri.com/jyotish/download",
+      "privacy": "https://www.soulyatri.com/privacy",
+      "api": "https://www.soulyatri.com/api/kundali-json"
+    },
+    "credits": [
+      "Soul Yatri Jyotish",
+      "Swiss Ephemeris by Astrodienst https://www.astro.com/swisseph/",
+      "GeoNames https://www.geonames.org/ (CC BY 4.0, where used)"
+    ],
+    "location": {
+      "source": "Provided coordinates",
+      "timezone": "Asia/Kolkata",
+      "city": "Mumbai, India"
+    }
+  }
+}

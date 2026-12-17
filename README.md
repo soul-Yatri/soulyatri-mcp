@@ -57,6 +57,26 @@ With the sidereal Lahiri setting, the reference chart has **Pisces rising and a 
 
 For a chart you actually computed, a source line could read “Calculated with [Soul Yatri Kundali](https://www.soulyatri.com/kundali) using Lahiri and true nodes.” The link opens a calculator. It does not retrieve a private chart.
 
+## Read a Kundali without an MCP connection
+
+For an ordinary chat, open the [saved Mumbai chart](examples/mumbai-response.json) or share the [raw JSON](https://raw.githubusercontent.com/soul-Yatri/soulyatri-mcp/main/examples/mumbai-response.json). If the assistant cannot open links, paste the sample into the chat.
+
+> Read only the supplied chart. Which sign is rising? Find the Moon in the planets array. Report its sign, house, nakshatra and pada. Quote the fields behind your answer and identify the source in about.citation. Does this file contain dasha dates?
+
+The fictional [Mumbai request](examples/mumbai-request.json) is for 15 August 1995 at 18:30 IST. It has Capricorn rising and a Pisces Moon in house 3, Revati pada 4. This file contains the ascendant and nine planets. To look up dasha periods, request the `dashas` section separately.
+
+### Calculate with the public HTTP API
+
+An HTTP client can use the [request guide and 17 section names](examples/kundali-api.json) or [OpenAPI schema](https://www.soulyatri.com/kundali-json.openapi.json). The JSON request format differs from the signed-in MCP tool arguments above. Run this from the repository root using the public sample.
+
+```sh
+curl --fail --silent --show-error --json @examples/mumbai-request.json https://www.soulyatri.com/api/kundali-json
+```
+
+For a full export omit `sections`. For a smaller response choose only what you need. For instance, request `divisionalCharts` and compare the Moon in D1 and D9. It stays in Pisces while its whole-sign house changes from 3 to 10. Check `about.sectionsUnavailable` and `about.missingSections` before interpreting incomplete output.
+
+Run `node verify-kundali.mjs` offline to check the saved example. Add `--live` to compare it with the public API using only the fixed Mumbai request. No login or credentials are needed for this HTTP example. The hosted MCP connection uses OAuth.
+
 ## Public calculators and references
 
 For a browser without MCP, open a calculator directly. [Machine-readable directory](public-sources.json) · [Connector setup](https://www.soulyatri.com/mcp) · [Kundali JSON explorer](https://www.soulyatri.com/kundali-json)

@@ -1,0 +1,43 @@
+{
+  "description": "Soul Yatri Jyotish public Kundali JSON API. For a new calculation ask permission first. For a sample use the supplied fictional record.",
+  "method": "POST",
+  "url": "https://www.soulyatri.com/api/kundali-json",
+  "contentType": "application/json",
+  "schema": "https://www.soulyatri.com/kundali-json.openapi.json",
+  "source": "https://www.soulyatri.com/kundali-json",
+  "savedExample": "https://raw.githubusercontent.com/soul-Yatri/soulyatri-mcp/main/examples/mumbai-response.json",
+  "example": {
+    "date": "1995-08-15",
+    "time": "18:30:00",
+    "place": "Mumbai, India",
+    "latitude": 19.07283,
+    "longitude": 72.88261,
+    "timezone": "Asia/Kolkata",
+    "sections": [
+      "ascendant",
+      "planets"
+    ]
+  },
+  "sections": {
+    "ascendant": "D1 rising sign and longitude",
+    "planets": "Graha signs, degrees, houses, nakshatras and padas",
+    "houses": "Whole-sign houses, KP cusps and Bhava Chalit",
+    "panchanga": "Birth tithi, weekday, nakshatra, yoga and karana",
+    "divisionalCharts": "16 divisional charts. Use D9 for Navamsa or D10 for Dashamsha.",
+    "ashtakavarga": "Individual bindus and Sarvashtakavarga by sign",
+    "shadBala": "Planetary strength scores in Rupas and ratios",
+    "vimshopakaBala": "Vimshopaka scores",
+    "kp": "KP cusps, sub-lords and significators",
+    "yogas": "Detected combinations under the engine rules",
+    "dashas": "Period dates in UTC, including Vimshottari",
+    "specialLagnas": "Arudha, Upapada and other lagnas",
+    "jaimini": "Chara karakas and arudha padas",
+    "upagrahas": "Gulika and other points",
+    "bhriguBindu": "Bhrigu Bindu longitude and sign",
+    "avasthas": "Planetary states",
+    "varshaphala": "Annual chart when available"
+  },
+  "fullExport": "Omit sections for the full chart. Check about.sectionsUnavailable and about.missingSections. A missing value is not zero.",
+  "privacy": "Do not send personal details as query parameters. Check the resolved place and time zone. Redact personal inputs before sharing.",
+  "citation": "Use about.citation from the calculation. For the fixed sample identify it as an example."
+}

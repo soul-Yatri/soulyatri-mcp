@@ -1,0 +1,12 @@
+{
+  "date": "1995-08-15",
+  "time": "18:30:00",
+  "place": "Mumbai, India",
+  "latitude": 19.07283,
+  "longitude": 72.88261,
+  "timezone": "Asia/Kolkata",
+  "sections": [
+    "ascendant",
+    "planets"
+  ]
+}
