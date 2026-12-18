@@ -1,6 +1,6 @@
 # Soul Yatri MCP
 
-Connect your assistant to Soul Yatri for Vedic birth charts, kundali matching, daily panchang, numerology and reflective tarot. [Muse connector listing](https://musedirectory.ai/connector/soul-yatri) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.soul-Yatri%2Fsoulyatri-mcp/versions/latest)
+Connect your assistant to Soul Yatri for Vedic birth charts, kundali matching, daily panchang, numerology and reflective tarot. [Connection guide](https://www.soulyatri.com/mcp) · [Independent Muse listing](https://musedirectory.ai/connector/soul-yatri) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.soul-Yatri%2Fsoulyatri-mcp/versions/latest)
 
 This repository contains installable client configurations and a Claude Code plugin. The hosted service runs separately.
 
@@ -12,15 +12,19 @@ This repository contains installable client configurations and a Claude Code plu
 
 ## Connect
 
-Choose one method. Sign in on Soul Yatri when prompted and review the requested permissions. A sleeping server may take a minute to respond. Opening the MCP URL in a browser is not a connection test.
+Check [service health](https://mcp.soulyatri.com/healthz) before setup. A 503 means the service is unavailable. You can [read the fictional chart offline](#read-a-kundali-without-an-mcp-connection) and try again later. A successful health check only confirms that the server responds.
+
+Choose one method. Sign in on Soul Yatri when prompted and review the requested permissions. Opening the MCP URL in a browser is not a connection test.
 
 | Client | Setup |
 | --- | --- |
-| Claude web or desktop | Add a custom connector in Settings → Connectors and paste the remote URL. |
-| ChatGPT | Where developer mode is available, create a custom app with the remote URL and OAuth. |
+| Claude web or desktop | Open **Connectors → + Add → Add custom connector**. Paste the remote URL. Select OAuth and automatic registration if prompted. Check [workspace requirements](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp). |
+| ChatGPT web | In an [eligible workspace](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt), open **Plugins → + → Add custom MCP server**. Enter the remote URL and select OAuth. Review permissions and the server warning before connecting. |
 | VS Code | Merge [servers](clients/vscode.json) into `.vscode/mcp.json`. |
 | Cursor | Merge [mcpServers](clients/cursor.json) into `.cursor/mcp.json`. |
-| Gemini CLI | Run `gemini extensions install https://github.com/soul-Yatri/soulyatri-mcp --ref main` or merge [mcpServers](clients/gemini.json) into `~/.gemini/settings.json`. |
+| Gemini CLI | Check [CLI eligibility](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/) and [the manifest](gemini-extension.json). Run `gemini extensions install https://github.com/soul-Yatri/soulyatri-mcp --ref main` or merge [mcpServers](clients/gemini.json) into `~/.gemini/settings.json`. In a new session run [`/mcp auth soul-yatri`](https://geminicli.com/docs/tools/mcp-server/). |
+| Gemini web and mobile | Installing the CLI extension does not add a connection in Gemini web or mobile. [Google’s custom app requirements](https://support.google.com/gemini/answer/17209137?hl=en) currently limit setup to US adults with a personal account, English and History on. Elsewhere, use the [saved chart](examples/mumbai.md) or [calculate a chart](https://www.soulyatri.com/kundali) and share only the placements you want to discuss. |
+| Meta Muse | Check **Settings → Connectors** in Muse. The independent listing above cannot confirm availability in your account. See [how Meta handles connector data](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/). |
 | Codex | Add [this table](clients/codex.toml) to `~/.codex/config.toml`, then run `codex mcp login soul-yatri`. |
 | Other clients | Use the remote URL in a client supporting Streamable HTTP and OAuth with dynamic client registration. |
 
