@@ -2,7 +2,7 @@
   "about": {
     "format": "soul-yatri-readable-chart-v1",
     "description": "Readable copy of the full Soul Yatri Jyotish chart. The app itself loads the .syj.json file; this file is for reading only.",
-    "generatedAt": "2026-12-17T05:24:46.780Z",
+    "generatedAt": "2026-12-26T10:36:05.768Z",
     "engineBuild": "soul-yatri-compute",
     "conventions": {
       "zodiac": "Sidereal, ayanamsa LAHIRI",
@@ -18,7 +18,8 @@
     "desktopVersion": "current",
     "citation": {
       "title": "Soul Yatri Jyotish",
-      "url": "https://www.soulyatri.com/kundali-json"
+      "url": "https://www.soulyatri.com/kundali-json",
+      "text": "Source: Soul Yatri, Kundali JSON calculator: https://www.soulyatri.com/kundali-json"
     },
     "attribution": "Calculated by Soul Yatri Jyotish • https://www.soulyatri.com/kundali-json",
     "license": {
@@ -40,7 +41,7 @@
       "GeoNames https://www.geonames.org/ (CC BY 4.0, where used)"
     ],
     "location": {
-      "source": "GEONAMES",
+      "source": "Provided coordinates",
       "timezone": "Asia/Kolkata",
       "city": "Mumbai, India"
     }
@@ -4047,7 +4048,7 @@
           "locator": "Ch.6 (Chandra Yogas)",
           "sourceId": "PHALADEEPIKA",
           "title": "Phaladeepika",
-          "url": "https://archive.org/details/PhaldeepikaMantreswara#ch-6-chandra-yogas"
+          "url": "https://archive.org/details/in.ernet.dli.2015.92117#ch-6-chandra-yogas"
         },
         "strength": "MODERATE"
       },
@@ -4070,7 +4071,7 @@
           "locator": "Ch.6 (Surya Yogas)",
           "sourceId": "PHALADEEPIKA",
           "title": "Phaladeepika",
-          "url": "https://archive.org/details/PhaldeepikaMantreswara#ch-6-surya-yogas"
+          "url": "https://archive.org/details/in.ernet.dli.2015.92117#ch-6-surya-yogas"
         },
         "strength": "STRONG"
       },
@@ -4148,459 +4149,459 @@
   },
   "dashas": {
     "ashtottari": {
-      "anchorEnd": "2100-05-04T12:03:31.482Z",
-      "anchorStart": "1992-05-03T12:03:31.482Z",
-      "birthRuler": "VENUS",
+      "anchorEnd": "2097-10-22T01:03:01.270Z",
+      "anchorStart": "1989-10-22T01:03:01.270Z",
+      "birthRuler": "RAHU",
       "depth": 2,
       "system": "ASHTOTTARI",
-      "birthLord": "Venus",
+      "birthLord": "Rahu",
       "levelsIncluded": 2,
       "periods": [
         {
           "level": "mahadasha",
-          "lord": "Venus",
-          "start": "1992-05-03T12:03:31.482Z",
-          "end": "2013-05-03T18:03:31.482Z",
+          "lord": "Rahu",
+          "start": "1989-10-22T01:03:01.270Z",
+          "end": "2001-10-22T01:03:01.270Z",
           "sub": [
             {
               "level": "antardasha",
+              "lord": "Rahu",
+              "start": "1989-10-22T01:03:01.270Z",
+              "end": "1991-02-21T01:03:01.270Z"
+            },
+            {
+              "level": "antardasha",
               "lord": "Venus",
-              "start": "1992-05-03T12:03:31.482Z",
-              "end": "1996-06-02T22:33:31.482Z"
+              "start": "1991-02-21T01:03:01.270Z",
+              "end": "1993-06-22T07:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Sun",
-              "start": "1996-06-02T22:33:31.482Z",
-              "end": "1997-08-03T01:33:31.482Z"
+              "start": "1993-06-22T07:03:01.270Z",
+              "end": "1994-02-20T19:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Moon",
-              "start": "1997-08-03T01:33:31.482Z",
-              "end": "2000-07-03T09:03:31.482Z"
+              "start": "1994-02-20T19:03:01.270Z",
+              "end": "1995-10-22T13:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mars",
-              "start": "2000-07-03T09:03:31.482Z",
-              "end": "2002-01-22T13:03:31.482Z"
+              "start": "1995-10-22T13:03:01.270Z",
+              "end": "1996-09-11T05:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mercury",
-              "start": "2002-01-22T13:03:31.482Z",
-              "end": "2005-05-13T21:33:31.482Z"
+              "start": "1996-09-11T05:03:01.270Z",
+              "end": "1998-08-02T03:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Saturn",
-              "start": "2005-05-13T21:33:31.482Z",
-              "end": "2007-04-24T02:33:31.482Z"
+              "start": "1998-08-02T03:03:01.270Z",
+              "end": "1999-09-11T23:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Jupiter",
-              "start": "2007-04-24T02:33:31.482Z",
-              "end": "2011-01-02T12:03:31.482Z"
+              "start": "1999-09-11T23:03:01.270Z",
+              "end": "2001-10-22T01:03:01.270Z"
+            }
+          ]
+        },
+        {
+          "level": "mahadasha",
+          "lord": "Venus",
+          "start": "2001-10-22T01:03:01.270Z",
+          "end": "2022-10-22T07:03:01.270Z",
+          "sub": [
+            {
+              "level": "antardasha",
+              "lord": "Venus",
+              "start": "2001-10-22T01:03:01.270Z",
+              "end": "2005-11-21T11:33:01.270Z"
+            },
+            {
+              "level": "antardasha",
+              "lord": "Sun",
+              "start": "2005-11-21T11:33:01.270Z",
+              "end": "2007-01-21T14:33:01.270Z"
+            },
+            {
+              "level": "antardasha",
+              "lord": "Moon",
+              "start": "2007-01-21T14:33:01.270Z",
+              "end": "2009-12-21T22:03:01.270Z"
+            },
+            {
+              "level": "antardasha",
+              "lord": "Mars",
+              "start": "2009-12-21T22:03:01.270Z",
+              "end": "2011-07-13T02:03:01.270Z"
+            },
+            {
+              "level": "antardasha",
+              "lord": "Mercury",
+              "start": "2011-07-13T02:03:01.270Z",
+              "end": "2014-11-01T10:33:01.270Z"
+            },
+            {
+              "level": "antardasha",
+              "lord": "Saturn",
+              "start": "2014-11-01T10:33:01.270Z",
+              "end": "2016-10-11T15:33:01.270Z"
+            },
+            {
+              "level": "antardasha",
+              "lord": "Jupiter",
+              "start": "2016-10-11T15:33:01.270Z",
+              "end": "2020-06-22T01:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Rahu",
-              "start": "2011-01-02T12:03:31.482Z",
-              "end": "2013-05-03T18:03:31.482Z"
+              "start": "2020-06-22T01:03:01.270Z",
+              "end": "2022-10-22T07:03:01.270Z"
             }
           ]
         },
         {
           "level": "mahadasha",
           "lord": "Sun",
-          "start": "2013-05-03T18:03:31.482Z",
-          "end": "2019-05-04T06:03:31.482Z",
+          "start": "2022-10-22T07:03:01.270Z",
+          "end": "2028-10-21T19:03:01.270Z",
           "sub": [
             {
               "level": "antardasha",
               "lord": "Sun",
-              "start": "2013-05-03T18:03:31.482Z",
-              "end": "2013-09-02T12:03:31.482Z"
+              "start": "2022-10-22T07:03:01.270Z",
+              "end": "2023-02-21T01:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Moon",
-              "start": "2013-09-02T12:03:31.482Z",
-              "end": "2014-07-03T21:03:31.482Z"
+              "start": "2023-02-21T01:03:01.270Z",
+              "end": "2023-12-22T10:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mars",
-              "start": "2014-07-03T21:03:31.482Z",
-              "end": "2014-12-13T05:03:31.482Z"
+              "start": "2023-12-22T10:03:01.270Z",
+              "end": "2024-06-01T18:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mercury",
-              "start": "2014-12-13T05:03:31.482Z",
-              "end": "2015-11-23T04:03:31.482Z"
+              "start": "2024-06-01T18:03:01.270Z",
+              "end": "2025-05-12T17:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Saturn",
-              "start": "2015-11-23T04:03:31.482Z",
-              "end": "2016-06-13T02:03:31.482Z"
+              "start": "2025-05-12T17:03:01.270Z",
+              "end": "2025-12-01T15:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Jupiter",
-              "start": "2016-06-13T02:03:31.482Z",
-              "end": "2017-07-03T15:03:31.482Z"
+              "start": "2025-12-01T15:03:01.270Z",
+              "end": "2026-12-22T04:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Rahu",
-              "start": "2017-07-03T15:03:31.482Z",
-              "end": "2018-03-04T03:03:31.482Z"
+              "start": "2026-12-22T04:03:01.270Z",
+              "end": "2027-08-22T16:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Venus",
-              "start": "2018-03-04T03:03:31.482Z",
-              "end": "2019-05-04T06:03:31.482Z"
+              "start": "2027-08-22T16:03:01.270Z",
+              "end": "2028-10-21T19:03:01.270Z"
             }
           ]
         },
         {
           "level": "mahadasha",
           "lord": "Moon",
-          "start": "2019-05-04T06:03:31.482Z",
-          "end": "2034-05-04T00:03:31.482Z",
+          "start": "2028-10-21T19:03:01.270Z",
+          "end": "2043-10-22T13:03:01.270Z",
           "sub": [
             {
               "level": "antardasha",
               "lord": "Moon",
-              "start": "2019-05-04T06:03:31.482Z",
-              "end": "2021-06-03T04:33:31.482Z"
+              "start": "2028-10-21T19:03:01.270Z",
+              "end": "2030-11-21T17:33:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mars",
-              "start": "2021-06-03T04:33:31.482Z",
-              "end": "2022-07-14T00:33:31.482Z"
+              "start": "2030-11-21T17:33:01.270Z",
+              "end": "2032-01-01T13:33:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mercury",
-              "start": "2022-07-14T00:33:31.482Z",
-              "end": "2024-11-22T10:03:31.482Z"
+              "start": "2032-01-01T13:33:01.270Z",
+              "end": "2034-05-12T23:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Saturn",
-              "start": "2024-11-22T10:03:31.482Z",
-              "end": "2026-04-13T17:03:31.482Z"
+              "start": "2034-05-12T23:03:01.270Z",
+              "end": "2035-10-02T06:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Jupiter",
-              "start": "2026-04-13T17:03:31.482Z",
-              "end": "2028-12-02T13:33:31.482Z"
+              "start": "2035-10-02T06:03:01.270Z",
+              "end": "2038-05-23T02:33:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Rahu",
-              "start": "2028-12-02T13:33:31.482Z",
-              "end": "2030-08-03T07:33:31.482Z"
+              "start": "2038-05-23T02:33:01.270Z",
+              "end": "2040-01-21T20:33:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Venus",
-              "start": "2030-08-03T07:33:31.482Z",
-              "end": "2033-07-03T15:03:31.482Z"
+              "start": "2040-01-21T20:33:01.270Z",
+              "end": "2042-12-22T04:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Sun",
-              "start": "2033-07-03T15:03:31.482Z",
-              "end": "2034-05-04T00:03:31.482Z"
+              "start": "2042-12-22T04:03:01.270Z",
+              "end": "2043-10-22T13:03:01.270Z"
             }
           ]
         },
         {
           "level": "mahadasha",
           "lord": "Mars",
-          "start": "2034-05-04T00:03:31.482Z",
-          "end": "2042-05-04T00:03:31.482Z",
+          "start": "2043-10-22T13:03:01.270Z",
+          "end": "2051-10-22T13:03:01.270Z",
           "sub": [
             {
               "level": "antardasha",
               "lord": "Mars",
-              "start": "2034-05-04T00:03:31.482Z",
-              "end": "2034-12-06T10:43:31.482Z"
+              "start": "2043-10-22T13:03:01.270Z",
+              "end": "2044-05-25T23:43:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mercury",
-              "start": "2034-12-06T10:43:31.482Z",
-              "end": "2036-03-10T09:23:31.482Z"
+              "start": "2044-05-25T23:43:01.270Z",
+              "end": "2045-08-28T22:23:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Saturn",
-              "start": "2036-03-10T09:23:31.482Z",
-              "end": "2036-12-05T22:43:31.482Z"
+              "start": "2045-08-28T22:23:01.270Z",
+              "end": "2046-05-26T11:43:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Jupiter",
-              "start": "2036-12-05T22:43:31.482Z",
-              "end": "2038-05-04T00:03:31.482Z"
+              "start": "2046-05-26T11:43:01.270Z",
+              "end": "2047-10-22T13:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Rahu",
-              "start": "2038-05-04T00:03:31.482Z",
-              "end": "2039-03-24T16:03:31.482Z"
+              "start": "2047-10-22T13:03:01.270Z",
+              "end": "2048-09-11T05:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Venus",
-              "start": "2039-03-24T16:03:31.482Z",
-              "end": "2040-10-12T20:03:31.482Z"
+              "start": "2048-09-11T05:03:01.270Z",
+              "end": "2050-04-02T09:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Sun",
-              "start": "2040-10-12T20:03:31.482Z",
-              "end": "2041-03-24T04:03:31.482Z"
+              "start": "2050-04-02T09:03:01.270Z",
+              "end": "2050-09-11T17:03:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Moon",
-              "start": "2041-03-24T04:03:31.482Z",
-              "end": "2042-05-04T00:03:31.482Z"
+              "start": "2050-09-11T17:03:01.270Z",
+              "end": "2051-10-22T13:03:01.270Z"
             }
           ]
         },
         {
           "level": "mahadasha",
           "lord": "Mercury",
-          "start": "2042-05-04T00:03:31.482Z",
-          "end": "2059-05-04T06:03:31.482Z",
+          "start": "2051-10-22T13:03:01.270Z",
+          "end": "2068-10-21T19:03:01.270Z",
           "sub": [
             {
               "level": "antardasha",
               "lord": "Mercury",
-              "start": "2042-05-04T00:03:31.482Z",
-              "end": "2045-01-05T09:13:31.482Z"
+              "start": "2051-10-22T13:03:01.270Z",
+              "end": "2054-06-25T22:13:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Saturn",
-              "start": "2045-01-05T09:13:31.482Z",
-              "end": "2046-08-03T07:33:31.482Z"
+              "start": "2054-06-25T22:13:01.270Z",
+              "end": "2056-01-21T20:33:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Jupiter",
-              "start": "2046-08-03T07:33:31.482Z",
-              "end": "2049-07-30T16:23:31.482Z"
+              "start": "2056-01-21T20:33:01.270Z",
+              "end": "2059-01-18T05:23:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Rahu",
-              "start": "2049-07-30T16:23:31.482Z",
-              "end": "2051-06-20T14:23:31.482Z"
+              "start": "2059-01-18T05:23:01.270Z",
+              "end": "2060-12-08T03:23:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Venus",
-              "start": "2051-06-20T14:23:31.482Z",
-              "end": "2054-10-09T22:53:31.482Z"
+              "start": "2060-12-08T03:23:01.270Z",
+              "end": "2064-03-29T11:53:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Sun",
-              "start": "2054-10-09T22:53:31.482Z",
-              "end": "2055-09-19T21:53:31.482Z"
+              "start": "2064-03-29T11:53:01.270Z",
+              "end": "2065-03-09T10:53:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Moon",
-              "start": "2055-09-19T21:53:31.482Z",
-              "end": "2058-01-29T07:23:31.482Z"
+              "start": "2065-03-09T10:53:01.270Z",
+              "end": "2067-07-19T20:23:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mars",
-              "start": "2058-01-29T07:23:31.482Z",
-              "end": "2059-05-04T06:03:31.482Z"
+              "start": "2067-07-19T20:23:01.270Z",
+              "end": "2068-10-21T19:03:01.270Z"
             }
           ]
         },
         {
           "level": "mahadasha",
           "lord": "Saturn",
-          "start": "2059-05-04T06:03:31.482Z",
-          "end": "2069-05-03T18:03:31.482Z",
+          "start": "2068-10-21T19:03:01.270Z",
+          "end": "2078-10-22T07:03:01.270Z",
           "sub": [
             {
               "level": "antardasha",
               "lord": "Saturn",
-              "start": "2059-05-04T06:03:31.482Z",
-              "end": "2060-04-06T10:43:31.482Z"
+              "start": "2068-10-21T19:03:01.270Z",
+              "end": "2069-09-24T23:43:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Jupiter",
-              "start": "2060-04-06T10:43:31.482Z",
-              "end": "2062-01-09T00:23:31.482Z"
+              "start": "2069-09-24T23:43:01.270Z",
+              "end": "2071-06-29T13:23:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Rahu",
-              "start": "2062-01-09T00:23:31.482Z",
-              "end": "2063-02-18T20:23:31.482Z"
+              "start": "2071-06-29T13:23:01.270Z",
+              "end": "2072-08-08T09:23:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Venus",
-              "start": "2063-02-18T20:23:31.482Z",
-              "end": "2065-01-29T01:23:31.482Z"
+              "start": "2072-08-08T09:23:01.270Z",
+              "end": "2074-07-19T14:23:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Sun",
-              "start": "2065-01-29T01:23:31.482Z",
-              "end": "2065-08-19T23:23:31.482Z"
+              "start": "2074-07-19T14:23:01.270Z",
+              "end": "2075-02-07T12:23:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Moon",
-              "start": "2065-08-19T23:23:31.482Z",
-              "end": "2067-01-09T06:23:31.482Z"
+              "start": "2075-02-07T12:23:01.270Z",
+              "end": "2076-06-28T19:23:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mars",
-              "start": "2067-01-09T06:23:31.482Z",
-              "end": "2067-10-06T19:43:31.482Z"
+              "start": "2076-06-28T19:23:01.270Z",
+              "end": "2077-03-26T08:43:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mercury",
-              "start": "2067-10-06T19:43:31.482Z",
-              "end": "2069-05-03T18:03:31.482Z"
+              "start": "2077-03-26T08:43:01.270Z",
+              "end": "2078-10-22T07:03:01.270Z"
             }
           ]
         },
         {
           "level": "mahadasha",
           "lord": "Jupiter",
-          "start": "2069-05-03T18:03:31.482Z",
-          "end": "2088-05-03T12:03:31.482Z",
+          "start": "2078-10-22T07:03:01.270Z",
+          "end": "2097-10-22T01:03:01.270Z",
           "sub": [
             {
               "level": "antardasha",
               "lord": "Jupiter",
-              "start": "2069-05-03T18:03:31.482Z",
-              "end": "2072-09-05T15:13:31.482Z"
+              "start": "2078-10-22T07:03:01.270Z",
+              "end": "2082-02-24T04:13:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Rahu",
-              "start": "2072-09-05T15:13:31.482Z",
-              "end": "2074-10-16T17:13:31.482Z"
+              "start": "2082-02-24T04:13:01.270Z",
+              "end": "2084-04-05T06:13:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Venus",
-              "start": "2074-10-16T17:13:31.482Z",
-              "end": "2078-06-27T02:43:31.482Z"
+              "start": "2084-04-05T06:13:01.270Z",
+              "end": "2087-12-15T15:43:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Sun",
-              "start": "2078-06-27T02:43:31.482Z",
-              "end": "2079-07-17T15:43:31.482Z"
+              "start": "2087-12-15T15:43:01.270Z",
+              "end": "2089-01-04T04:43:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Moon",
-              "start": "2079-07-17T15:43:31.482Z",
-              "end": "2082-03-07T12:13:31.482Z"
+              "start": "2089-01-04T04:43:01.270Z",
+              "end": "2091-08-26T01:13:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mars",
-              "start": "2082-03-07T12:13:31.482Z",
-              "end": "2083-08-03T13:33:31.482Z"
+              "start": "2091-08-26T01:13:01.270Z",
+              "end": "2093-01-21T02:33:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Mercury",
-              "start": "2083-08-03T13:33:31.482Z",
-              "end": "2086-07-30T22:23:31.482Z"
+              "start": "2093-01-21T02:33:01.270Z",
+              "end": "2096-01-18T11:23:01.270Z"
             },
             {
               "level": "antardasha",
               "lord": "Saturn",
-              "start": "2086-07-30T22:23:31.482Z",
-              "end": "2088-05-03T12:03:31.482Z"
-            }
-          ]
-        },
-        {
-          "level": "mahadasha",
-          "lord": "Rahu",
-          "start": "2088-05-03T12:03:31.482Z",
-          "end": "2100-05-04T12:03:31.482Z",
-          "sub": [
-            {
-              "level": "antardasha",
-              "lord": "Rahu",
-              "start": "2088-05-03T12:03:31.482Z",
-              "end": "2089-09-02T12:03:31.482Z"
-            },
-            {
-              "level": "antardasha",
-              "lord": "Venus",
-              "start": "2089-09-02T12:03:31.482Z",
-              "end": "2092-01-02T18:03:31.482Z"
-            },
-            {
-              "level": "antardasha",
-              "lord": "Sun",
-              "start": "2092-01-02T18:03:31.482Z",
-              "end": "2092-09-02T06:03:31.482Z"
-            },
-            {
-              "level": "antardasha",
-              "lord": "Moon",
-              "start": "2092-09-02T06:03:31.482Z",
-              "end": "2094-05-04T00:03:31.482Z"
-            },
-            {
-              "level": "antardasha",
-              "lord": "Mars",
-              "start": "2094-05-04T00:03:31.482Z",
-              "end": "2095-03-24T16:03:31.482Z"
-            },
-            {
-              "level": "antardasha",
-              "lord": "Mercury",
-              "start": "2095-03-24T16:03:31.482Z",
-              "end": "2097-02-11T14:03:31.482Z"
-            },
-            {
-              "level": "antardasha",
-              "lord": "Saturn",
-              "start": "2097-02-11T14:03:31.482Z",
-              "end": "2098-03-24T10:03:31.482Z"
-            },
-            {
-              "level": "antardasha",
-              "lord": "Jupiter",
-              "start": "2098-03-24T10:03:31.482Z",
-              "end": "2100-05-04T12:03:31.482Z"
+              "start": "2096-01-18T11:23:01.270Z",
+              "end": "2097-10-22T01:03:01.270Z"
             }
           ]
         }
@@ -11981,29 +11982,38 @@
       "lord": "Mercury"
     },
     "Bhava Lagna": {
-      "degreeInSign": 0.662516,
-      "degreeInSignDms": "0°39'45\"",
-      "longitude": 270.662516,
-      "longitudeDms": "270°39'45\"",
+      "degreeInSign": 0.619716,
+      "degreeInSignDms": "0°37'11\"",
+      "longitude": 300.619716,
+      "longitudeDms": "300°37'11\"",
       "name": "Bhava Lagna",
-      "sign": "Capricorn",
-      "signIndex": 9
+      "sign": "Aquarius",
+      "signIndex": 10
     },
     "Hora Lagna": {
-      "degreeInSign": 5.107383,
-      "degreeInSignDms": "5°06'27\"",
-      "longitude": 215.107383,
-      "longitudeDms": "215°06'27\"",
+      "degreeInSign": 3.286637,
+      "degreeInSignDms": "3°17'12\"",
+      "longitude": 123.286637,
+      "longitudeDms": "123°17'12\"",
       "name": "Hora Lagna",
-      "sign": "Scorpio",
-      "signIndex": 7
+      "sign": "Leo",
+      "signIndex": 4
     },
     "Ghatika Lagna": {
-      "degreeInSign": 11.774685,
-      "degreeInSignDms": "11°46'29\"",
-      "longitude": 311.774685,
-      "longitudeDms": "311°46'29\"",
+      "degreeInSign": 11.287398,
+      "degreeInSignDms": "11°17'15\"",
+      "longitude": 311.287398,
+      "longitudeDms": "311°17'15\"",
       "name": "Ghatika Lagna",
+      "sign": "Aquarius",
+      "signIndex": 10
+    },
+    "Varnada Lagna": {
+      "degreeInSign": 19.035452,
+      "degreeInSignDms": "19°02'08\"",
+      "longitude": 319.035452,
+      "longitudeDms": "319°02'08\"",
+      "name": "Varnada Lagna",
       "sign": "Aquarius",
       "signIndex": 10
     },
@@ -12017,13 +12027,13 @@
       "signIndex": 8
     },
     "Pranapada": {
-      "degreeInSign": 25.109287,
-      "degreeInSignDms": "25°06'33\"",
-      "longitude": 145.109287,
-      "longitudeDms": "145°06'33\"",
+      "degreeInSign": 21.778491,
+      "degreeInSignDms": "21°46'43\"",
+      "longitude": 171.778491,
+      "longitudeDms": "171°46'43\"",
       "name": "Pranapada",
-      "sign": "Leo",
-      "signIndex": 4
+      "sign": "Virgo",
+      "signIndex": 5
     }
   },
   "jaimini": {
@@ -13993,7 +14003,7 @@
         },
         "body": "MOON",
         "deeptadi": {
-          "label": "Mischievous",
+          "label": "Wicked",
           "state": "KHALA"
         },
         "degreeInSign": 29.172535,
@@ -14221,52 +14231,53 @@
   },
   "varshaphala": {
     "age": 31,
+    "byDay": true,
     "muddaDasha": {
       "periods": [
         {
-          "end": "2026-10-06T05:23:06.892Z",
-          "ruler": "MERCURY",
+          "end": "2026-09-14T22:02:06.892Z",
+          "ruler": "MOON",
           "start": "2026-08-15T11:32:06.892Z"
         },
         {
-          "end": "2026-10-27T12:44:06.892Z",
-          "ruler": "KETU",
+          "end": "2026-10-06T05:23:06.892Z",
+          "ruler": "MARS",
+          "start": "2026-09-14T22:02:06.892Z"
+        },
+        {
+          "end": "2026-11-30T00:17:06.892Z",
+          "ruler": "RAHU",
           "start": "2026-10-06T05:23:06.892Z"
         },
         {
-          "end": "2026-12-27T09:44:06.892Z",
-          "ruler": "VENUS",
-          "start": "2026-10-27T12:44:06.892Z"
-        },
-        {
-          "end": "2027-01-14T16:02:06.892Z",
-          "ruler": "SUN",
-          "start": "2026-12-27T09:44:06.892Z"
-        },
-        {
-          "end": "2027-02-14T02:32:06.892Z",
-          "ruler": "MOON",
-          "start": "2027-01-14T16:02:06.892Z"
-        },
-        {
-          "end": "2027-03-07T09:53:06.892Z",
-          "ruler": "MARS",
-          "start": "2027-02-14T02:32:06.892Z"
-        },
-        {
-          "end": "2027-05-01T04:47:06.892Z",
-          "ruler": "RAHU",
-          "start": "2027-03-07T09:53:06.892Z"
-        },
-        {
-          "end": "2027-06-18T21:35:06.892Z",
+          "end": "2027-01-17T17:05:06.892Z",
           "ruler": "JUPITER",
-          "start": "2027-05-01T04:47:06.892Z"
+          "start": "2026-11-30T00:17:06.892Z"
+        },
+        {
+          "end": "2027-03-16T13:02:06.892Z",
+          "ruler": "SATURN",
+          "start": "2027-01-17T17:05:06.892Z"
+        },
+        {
+          "end": "2027-05-07T06:53:06.892Z",
+          "ruler": "MERCURY",
+          "start": "2027-03-16T13:02:06.892Z"
+        },
+        {
+          "end": "2027-05-28T14:14:06.892Z",
+          "ruler": "KETU",
+          "start": "2027-05-07T06:53:06.892Z"
+        },
+        {
+          "end": "2027-07-28T11:14:06.892Z",
+          "ruler": "VENUS",
+          "start": "2027-05-28T14:14:06.892Z"
         },
         {
           "end": "2027-08-15T17:32:06.892Z",
-          "ruler": "SATURN",
-          "start": "2027-06-18T21:35:06.892Z"
+          "ruler": "SUN",
+          "start": "2027-07-28T11:14:06.892Z"
         }
       ]
     },
@@ -14283,66 +14294,66 @@
     "panchaVargiyaBala": [
       {
         "body": "SUN",
-        "drekkana": 3.75,
-        "hadda": 3.75,
-        "kshetra": 3,
-        "navamsa": 3.75,
-        "total": 16.939997,
-        "uccha": 2.689997
+        "drekkana": 1.875,
+        "hadda": 2.8125,
+        "kshetra": 5.625,
+        "navamsa": 0.3125,
+        "total": 12.612776,
+        "uccha": 1.987776
       },
       {
         "body": "MOON",
-        "drekkana": 3.75,
-        "hadda": 3.75,
-        "kshetra": 3,
-        "navamsa": 3.75,
-        "total": 16.699879,
-        "uccha": 2.449879
+        "drekkana": 1.875,
+        "hadda": 2.8125,
+        "kshetra": 5.625,
+        "navamsa": 0.3125,
+        "total": 12.258253,
+        "uccha": 1.633253
       },
       {
         "body": "MARS",
-        "drekkana": 3.75,
-        "hadda": 3.75,
-        "kshetra": 3,
-        "navamsa": 3.75,
-        "total": 15.271159,
-        "uccha": 1.021159
+        "drekkana": 1.25,
+        "hadda": 0.9375,
+        "kshetra": 3.75,
+        "navamsa": 0.625,
+        "total": 7.937717,
+        "uccha": 1.375217
       },
       {
         "body": "MERCURY",
-        "drekkana": 3.75,
-        "hadda": 7.5,
-        "kshetra": 3,
-        "navamsa": 3.75,
-        "total": 23.538808,
-        "uccha": 5.538808
+        "drekkana": 2.5,
+        "hadda": 3.75,
+        "kshetra": 5.625,
+        "navamsa": 0.625,
+        "total": 15.859206,
+        "uccha": 3.359206
       },
       {
         "body": "JUPITER",
-        "drekkana": 3.75,
-        "hadda": 3.75,
-        "kshetra": 7.5,
-        "navamsa": 3.75,
-        "total": 25.711638,
-        "uccha": 6.961638
+        "drekkana": 0.625,
+        "hadda": 0.9375,
+        "kshetra": 5.625,
+        "navamsa": 0.625,
+        "total": 12.509147,
+        "uccha": 4.696647
       },
       {
         "body": "VENUS",
-        "drekkana": 3.75,
-        "hadda": 7.5,
-        "kshetra": 0,
-        "navamsa": 7.5,
-        "total": 19.221455,
-        "uccha": 0.471455
+        "drekkana": 2.5,
+        "hadda": 3.75,
+        "kshetra": 5.625,
+        "navamsa": 1.25,
+        "total": 13.477363,
+        "uccha": 0.352363
       },
       {
         "body": "SATURN",
-        "drekkana": 3.75,
-        "hadda": 3.75,
-        "kshetra": 3,
-        "navamsa": 7.5,
-        "total": 18.533654,
-        "uccha": 0.533654
+        "drekkana": 0.625,
+        "hadda": 0.9375,
+        "kshetra": 5.625,
+        "navamsa": 1.25,
+        "total": 9.265492,
+        "uccha": 0.827992
       }
     ],
     "patyayiniDasha": {
@@ -14403,12 +14414,12 @@
       {
         "degreeInSign": 1.68375,
         "degreeInSignDms": "1°41'02\"",
-        "formula": "Moon − Sun + Lagna",
-        "longitude": 301.68375,
-        "longitudeDms": "301°41'02\"",
+        "formula": "Moon − Sun + Lagna + 30°",
+        "longitude": 331.68375,
+        "longitudeDms": "331°41'02\"",
         "name": "Punya",
-        "sign": "Aquarius",
-        "signIndex": 10
+        "sign": "Pisces",
+        "signIndex": 11
       },
       {
         "degreeInSign": 20.158087,
@@ -14423,7 +14434,7 @@
       {
         "degreeInSign": 10.157868,
         "degreeInSignDms": "10°09'28\"",
-        "formula": "Jupiter − Punya-saham + Lagna",
+        "formula": "Jupiter − Punya-saham + Lagna + 30°",
         "longitude": 70.157868,
         "longitudeDms": "70°09'28\"",
         "name": "Yasas",
@@ -14433,7 +14444,7 @@
       {
         "degreeInSign": 28.551867,
         "degreeInSignDms": "28°33'07\"",
-        "formula": "Jupiter − Punya-saham + Venus",
+        "formula": "Jupiter − Punya-saham + Venus + 30°",
         "longitude": 328.551867,
         "longitudeDms": "328°33'07\"",
         "name": "Mitra",
@@ -14443,7 +14454,7 @@
       {
         "degreeInSign": 2.729344,
         "degreeInSignDms": "2°43'46\"",
-        "formula": "Mars − Punya-saham + Lagna",
+        "formula": "Mars − Punya-saham + Lagna + 30°",
         "longitude": 32.729344,
         "longitudeDms": "32°43'46\"",
         "name": "Mahatmya",
@@ -14453,7 +14464,7 @@
       {
         "degreeInSign": 10.168568,
         "degreeInSignDms": "10°10'07\"",
-        "formula": "Mercury − Punya-saham + Lagna",
+        "formula": "Mercury − Punya-saham + Lagna + 30°",
         "longitude": 70.168568,
         "longitudeDms": "70°10'07\"",
         "name": "Asha",
@@ -14463,7 +14474,7 @@
       {
         "degreeInSign": 2.729344,
         "degreeInSignDms": "2°43'46\"",
-        "formula": "Mars − Punya-saham + Lagna",
+        "formula": "Mars − Punya-saham + Lagna + 30°",
         "longitude": 32.729344,
         "longitudeDms": "32°43'46\"",
         "name": "Samartha",
@@ -14473,22 +14484,22 @@
       {
         "degreeInSign": 21.649316,
         "degreeInSignDms": "21°38'58\"",
-        "formula": "Jupiter − Saturn + Lagna",
-        "longitude": 21.649316,
-        "longitudeDms": "21°38'58\"",
+        "formula": "Jupiter − Saturn + Lagna + 30°",
+        "longitude": 51.649316,
+        "longitudeDms": "51°38'58\"",
         "name": "Bhratri",
-        "sign": "Aries",
-        "signIndex": 0
+        "sign": "Taurus",
+        "signIndex": 1
       },
       {
         "degreeInSign": 10.157868,
         "degreeInSignDms": "10°09'28\"",
-        "formula": "Jupiter − Moon + Sun",
-        "longitude": 70.157868,
-        "longitudeDms": "70°09'28\"",
+        "formula": "Jupiter − Moon + Sun + 30°",
+        "longitude": 100.157868,
+        "longitudeDms": "100°09'28\"",
         "name": "Gaurava",
-        "sign": "Gemini",
-        "signIndex": 2
+        "sign": "Cancer",
+        "signIndex": 3
       },
       {
         "degreeInSign": 17.673152,
@@ -14553,22 +14564,22 @@
       {
         "degreeInSign": 11.91032,
         "degreeInSignDms": "11°54'37\"",
-        "formula": "Lagna − Moon + Saturn",
-        "longitude": 101.91032,
-        "longitudeDms": "101°54'37\"",
+        "formula": "Lagna − Moon + Saturn + 30°",
+        "longitude": 131.91032,
+        "longitudeDms": "131°54'37\"",
         "name": "Roga",
-        "sign": "Cancer",
-        "signIndex": 3
+        "sign": "Leo",
+        "signIndex": 4
       },
       {
         "degreeInSign": 3.349442,
         "degreeInSignDms": "3°20'58\"",
-        "formula": "Jupiter − Mars + Lagna",
-        "longitude": 303.349442,
-        "longitudeDms": "303°20'58\"",
+        "formula": "Jupiter − Mars + Lagna + 30°",
+        "longitude": 333.349442,
+        "longitudeDms": "333°20'58\"",
         "name": "Kali",
-        "sign": "Aquarius",
-        "signIndex": 10
+        "sign": "Pisces",
+        "signIndex": 11
       },
       {
         "degreeInSign": 18.481694,
@@ -14603,52 +14614,52 @@
       {
         "degreeInSign": 27.480849,
         "degreeInSignDms": "27°28'51\"",
-        "formula": "9th cusp − 9th-lord + Lagna",
-        "longitude": 267.480849,
-        "longitudeDms": "267°28'51\"",
+        "formula": "9th cusp − 9th lord + Lagna + 30°",
+        "longitude": 297.480849,
+        "longitudeDms": "297°28'51\"",
         "name": "Paradesa",
-        "sign": "Sagittarius",
-        "signIndex": 8
+        "sign": "Capricorn",
+        "signIndex": 9
       },
       {
         "degreeInSign": 16.948622,
         "degreeInSignDms": "16°56'55\"",
-        "formula": "Sun − Punya + 2nd-lord",
-        "longitude": 166.948622,
-        "longitudeDms": "166°56'55\"",
+        "formula": "Sun − Punya-saham + 2nd lord",
+        "longitude": 136.948622,
+        "longitudeDms": "136°56'55\"",
         "name": "Artha",
-        "sign": "Virgo",
-        "signIndex": 5
+        "sign": "Leo",
+        "signIndex": 4
       },
       {
         "degreeInSign": 11.795766,
         "degreeInSignDms": "11°47'45\"",
-        "formula": "Venus − Sun + Lagna",
-        "longitude": 311.795766,
-        "longitudeDms": "311°47'45\"",
+        "formula": "Venus − Sun + Lagna + 30°",
+        "longitude": 341.795766,
+        "longitudeDms": "341°47'45\"",
         "name": "Paradara",
-        "sign": "Aquarius",
-        "signIndex": 10
+        "sign": "Pisces",
+        "signIndex": 11
       },
       {
         "degreeInSign": 23.435984,
         "degreeInSignDms": "23°26'10\"",
         "formula": "Saturn − Sun + Punya-saham",
-        "longitude": 173.435984,
-        "longitudeDms": "173°26'10\"",
+        "longitude": 203.435984,
+        "longitudeDms": "203°26'10\"",
         "name": "Karyasiddhi",
-        "sign": "Virgo",
-        "signIndex": 5
+        "sign": "Libra",
+        "signIndex": 6
       },
       {
         "degreeInSign": 20.043533,
         "degreeInSignDms": "20°02'37\"",
-        "formula": "Venus − Saturn + Lagna",
-        "longitude": 80.043533,
-        "longitudeDms": "80°02'37\"",
+        "formula": "Venus − Saturn + Lagna + 30°",
+        "longitude": 110.043533,
+        "longitudeDms": "110°02'37\"",
         "name": "Vivaha",
-        "sign": "Gemini",
-        "signIndex": 2
+        "sign": "Cancer",
+        "signIndex": 3
       },
       {
         "degreeInSign": 11.91032,
@@ -14663,17 +14674,17 @@
       {
         "degreeInSign": 1.74366,
         "degreeInSignDms": "1°44'37\"",
-        "formula": "Venus − Mars + Lagna",
-        "longitude": 1.74366,
-        "longitudeDms": "1°44'37\"",
+        "formula": "Venus − Mars + Lagna + 30°",
+        "longitude": 31.74366,
+        "longitudeDms": "31°44'37\"",
         "name": "Sraddha",
-        "sign": "Aries",
-        "signIndex": 0
+        "sign": "Taurus",
+        "signIndex": 1
       },
       {
         "degreeInSign": 18.718746,
         "degreeInSignDms": "18°43'07\"",
-        "formula": "Mrityu-saham − Punya-saham + Lagna",
+        "formula": "Mrityu-saham − Punya-saham + Lagna + 30°",
         "longitude": 228.718746,
         "longitudeDms": "228°43'07\"",
         "name": "Preeti",
@@ -14683,17 +14694,17 @@
       {
         "degreeInSign": 4.231273,
         "degreeInSignDms": "4°13'53\"",
-        "formula": "Mars − Saturn + Mercury",
-        "longitude": 184.231273,
-        "longitudeDms": "184°13'53\"",
+        "formula": "Mars − Saturn + Mercury + 30°",
+        "longitude": 214.231273,
+        "longitudeDms": "214°13'53\"",
         "name": "Jadya",
-        "sign": "Libra",
-        "signIndex": 6
+        "sign": "Scorpio",
+        "signIndex": 7
       },
       {
         "degreeInSign": 2.729344,
         "degreeInSignDms": "2°43'46\"",
-        "formula": "Mars − Punya-saham + Lagna",
+        "formula": "Mars − Punya-saham + Lagna + 30°",
         "longitude": 32.729344,
         "longitudeDms": "32°43'46\"",
         "name": "Vyapara",
@@ -14703,12 +14714,12 @@
       {
         "degreeInSign": 14.220792,
         "degreeInSignDms": "14°13'15\"",
-        "formula": "Mars − Saturn + Lagna",
-        "longitude": 344.220792,
-        "longitudeDms": "344°13'15\"",
+        "formula": "Mars − Saturn + Lagna + 30°",
+        "longitude": 14.220792,
+        "longitudeDms": "14°13'15\"",
         "name": "Satru",
-        "sign": "Pisces",
-        "signIndex": 11
+        "sign": "Aries",
+        "signIndex": 0
       },
       {
         "degreeInSign": 11.91032,
@@ -14723,32 +14734,32 @@
       {
         "degreeInSign": 17.673152,
         "degreeInSignDms": "17°40'23\"",
-        "formula": "Punya-saham − Moon + Saturn",
-        "longitude": 137.673152,
-        "longitudeDms": "137°40'23\"",
+        "formula": "Punya-saham − Moon + Saturn + 30°",
+        "longitude": 197.673152,
+        "longitudeDms": "197°40'23\"",
         "name": "Bandhana",
-        "sign": "Leo",
-        "signIndex": 4
-      },
-      {
-        "degreeInSign": 0.210193,
-        "degreeInSignDms": "0°12'37\"",
-        "formula": "Lagna − 8th-lord + Mars",
-        "longitude": 180.210193,
-        "longitudeDms": "180°12'37\"",
-        "name": "Apamrityu",
         "sign": "Libra",
         "signIndex": 6
       },
       {
+        "degreeInSign": 0.210193,
+        "degreeInSignDms": "0°12'37\"",
+        "formula": "Lagna − 8th lord + Mars + 30°",
+        "longitude": 210.210193,
+        "longitudeDms": "210°12'37\"",
+        "name": "Apamrityu",
+        "sign": "Scorpio",
+        "signIndex": 7
+      },
+      {
         "degreeInSign": 20.043533,
         "degreeInSignDms": "20°02'37\"",
-        "formula": "11th-lord − 2nd-lord + Lagna",
-        "longitude": 80.043533,
-        "longitudeDms": "80°02'37\"",
+        "formula": "11th lord − 2nd lord + Lagna + 30°",
+        "longitude": 110.043533,
+        "longitudeDms": "110°02'37\"",
         "name": "Labha",
-        "sign": "Gemini",
-        "signIndex": 2
+        "sign": "Cancer",
+        "signIndex": 3
       },
       {
         "degreeInSign": 13.401549,
@@ -14763,12 +14774,12 @@
       {
         "degreeInSign": 20.043533,
         "degreeInSignDms": "20°02'37\"",
-        "formula": "Venus − Saturn + Lagna",
-        "longitude": 80.043533,
-        "longitudeDms": "80°02'37\"",
+        "formula": "Venus − Saturn + Lagna + 30°",
+        "longitude": 110.043533,
+        "longitudeDms": "110°02'37\"",
         "name": "Manmatha",
-        "sign": "Gemini",
-        "signIndex": 2
+        "sign": "Cancer",
+        "signIndex": 3
       },
       {
         "degreeInSign": 13.412249,
@@ -14791,7 +14802,7 @@
         ],
         "ithasalaKind": "Bhavishya",
         "name": "Ithasala",
-        "note": "Ithaśāla (Bhavishya) at 60° (orb 10.05°): SUN applies to MARS.",
+        "note": "Ithaśāla (Bhavishya) at 60° (orb 10.05°): the SUN applies to MARS.",
         "orb": 10.052107
       },
       {
@@ -14801,7 +14812,7 @@
           "SATURN"
         ],
         "name": "Isarapha",
-        "note": "Īśarāpha at 120° (orb 8.25°): SUN separates from SATURN — matter has passed.",
+        "note": "Īśarāpha at 120° (orb 8.25°): the SUN separates from SATURN, so the matter has passed.",
         "orb": 8.247767
       },
       {
@@ -14811,7 +14822,7 @@
           "SATURN"
         ],
         "name": "Khallasara",
-        "note": "Khallāsara at 120°: retrograde involvement while separating — the promise is withdrawn.",
+        "note": "Khallāsara at 120°: a retrograde planet takes part in a separating aspect, so the promise is withdrawn.",
         "orb": 8.247767
       },
       {
@@ -14822,7 +14833,7 @@
         ],
         "ithasalaKind": "Vartamana",
         "name": "Ithasala",
-        "note": "Ithaśāla (Vartamana) at 90° (orb 4.29°): MOON applies to MARS.",
+        "note": "Ithaśāla (Vartamana) at 90° (orb 4.29°): the MOON applies to MARS.",
         "orb": 4.289275
       },
       {
@@ -14832,7 +14843,7 @@
           "MARS"
         ],
         "name": "GairiKamboola",
-        "note": "Gairi-Kambūla (Dura-phala): the Moon forms Ithaśāla with MARS, but not the Lagna/Year-lord — a partial Kambūla.",
+        "note": "Gairi-Kambūla (Dura-phala): the Moon forms Ithaśāla with MARS, but not with the lagna lord or the year lord, so it is a partial Kambūla.",
         "orb": 4.289275
       },
       {
@@ -14842,7 +14853,7 @@
           "MARS"
         ],
         "name": "Isarapha",
-        "note": "Īśarāpha at 90° (orb 5.82°): VENUS separates from MARS — matter has passed.",
+        "note": "Īśarāpha at 90° (orb 5.82°): VENUS separates from MARS, so the matter has passed.",
         "orb": 5.822741
       },
       {
@@ -14852,7 +14863,7 @@
           "JUPITER"
         ],
         "name": "Isarapha",
-        "note": "Īśarāpha at 0° (orb 0.01°): MERCURY separates from JUPITER — matter has passed.",
+        "note": "Īśarāpha at 0° (orb 0.01°): MERCURY separates from JUPITER, so the matter has passed.",
         "orb": 0.0107
       },
       {
@@ -14862,7 +14873,7 @@
           "JUPITER"
         ],
         "name": "Durapha",
-        "note": "Durapha at 0°: separating aspect with combustion (MERCURY) — fading affairs.",
+        "note": "Durapha at 0°: a separating aspect with a combust planet (MERCURY), so the affair fades.",
         "orb": 0.0107
       },
       {
@@ -14872,7 +14883,7 @@
           "VENUS"
         ],
         "name": "Isarapha",
-        "note": "Īśarāpha at 60° (orb 1.62°): MERCURY separates from VENUS — matter has passed.",
+        "note": "Īśarāpha at 60° (orb 1.62°): MERCURY separates from VENUS, so the matter has passed.",
         "orb": 1.616483
       },
       {
@@ -14882,7 +14893,7 @@
           "VENUS"
         ],
         "name": "Durapha",
-        "note": "Durapha at 60°: separating aspect with combustion (MERCURY) — fading affairs.",
+        "note": "Durapha at 60°: a separating aspect with a combust planet (MERCURY), so the affair fades.",
         "orb": 1.616483
       },
       {
@@ -14903,7 +14914,7 @@
           "SATURN"
         ],
         "name": "Manau",
-        "note": "Manaū at 120°: direct MERCURY applies to retrograde SATURN — fruition with effort/altered course.",
+        "note": "Manaū at 120°: MERCURY (direct) applies to SATURN (retrograde), so the result comes with effort or by a changed course.",
         "orb": 4.260903
       },
       {
@@ -14913,7 +14924,7 @@
           "SATURN"
         ],
         "name": "Radda",
-        "note": "Radda at 120°: a combust planet (MERCURY) spoils the Ithaśāla — obstruction.",
+        "note": "Radda at 120°: a combust planet (MERCURY) spoils the Ithaśāla, which obstructs the matter.",
         "orb": 4.260903
       },
       {
@@ -14945,7 +14956,7 @@
           "SATURN"
         ],
         "name": "Manau",
-        "note": "Manaū at 120°: direct JUPITER applies to retrograde SATURN — fruition with effort/altered course.",
+        "note": "Manaū at 120°: JUPITER (direct) applies to SATURN (retrograde), so the result comes with effort or by a changed course.",
         "orb": 4.271603
       },
       {
@@ -14966,7 +14977,7 @@
           "SATURN"
         ],
         "name": "Manau",
-        "note": "Manaū at 180°: direct VENUS applies to retrograde SATURN — fruition with effort/altered course.",
+        "note": "Manaū at 180°: VENUS (direct) applies to SATURN (retrograde), so the result comes with effort or by a changed course.",
         "orb": 5.877386
       },
       {
@@ -14976,7 +14987,7 @@
           "VENUS"
         ],
         "name": "Yamaya",
-        "note": "Yamayā (collection): VENUS — faster than both MARS and JUPITER — gathers their light and joins them."
+        "note": "Yamayā (collection): VENUS, faster than both MARS and JUPITER, gathers their light and joins them."
       },
       {
         "bodies": [
@@ -14985,7 +14996,7 @@
           "SUN"
         ],
         "name": "Yamaya",
-        "note": "Yamayā (collection): SUN — faster than both MARS and SATURN — gathers their light and joins them."
+        "note": "Yamayā (collection): the SUN, faster than both MARS and SATURN, gathers their light and joins them."
       },
       {
         "aspectAngle": 60,
@@ -14994,7 +15005,7 @@
           "JUPITER"
         ],
         "name": "DutthothaDavira",
-        "note": "Dutthotha-Davīra at 60°: an applying aspect spoiled by a debilitated participant — the benefit is undermined.",
+        "note": "Dutthotha-Davīra at 60°: an applying aspect is spoiled by a debilitated planet in it, so the benefit is undermined.",
         "orb": 1.605783
       },
       {
@@ -15004,7 +15015,7 @@
           "SATURN"
         ],
         "name": "DutthothaDavira",
-        "note": "Dutthotha-Davīra at 180°: an applying aspect spoiled by a debilitated participant — the benefit is undermined.",
+        "note": "Dutthotha-Davīra at 180°: an applying aspect is spoiled by a debilitated planet in it, so the benefit is undermined.",
         "orb": 5.877386
       },
       {
@@ -15017,7 +15028,7 @@
           "JUPITER"
         ],
         "name": "Tambira",
-        "note": "Tāmbīra: 5 grahas locked in a 60° aspect chain — the year's matters are strongly compounded."
+        "note": "Tāmbīra: 5 grahas are locked in a 60° aspect chain, so the year's matters are strongly compounded."
       },
       {
         "aspectAngle": 90,
@@ -15027,7 +15038,7 @@
           "VENUS"
         ],
         "name": "Tambira",
-        "note": "Tāmbīra: 3 grahas locked in a 90° aspect chain — the year's matters are strongly compounded."
+        "note": "Tāmbīra: 3 grahas are locked in a 90° aspect chain, so the year's matters are strongly compounded."
       },
       {
         "aspectAngle": 120,
@@ -15038,7 +15049,7 @@
           "JUPITER"
         ],
         "name": "Tambira",
-        "note": "Tāmbīra: 4 grahas locked in a 120° aspect chain — the year's matters are strongly compounded."
+        "note": "Tāmbīra: 4 grahas are locked in a 120° aspect chain, so the year's matters are strongly compounded."
       },
       {
         "bodies": [
@@ -15046,7 +15057,7 @@
           "JUPITER"
         ],
         "name": "Kuttha",
-        "note": "Kuttha: MERCURY is combust yet in Tājika aspect with JUPITER — its significations are cut off by the Sun."
+        "note": "Kuttha: MERCURY is combust yet in Tājika aspect with JUPITER, so its significations are cut off by the Sun."
       }
     ],
     "varsha": {
@@ -15247,38 +15258,44 @@
       ]
     },
     "year": 2026,
-    "yearLord": "JUPITER",
+    "yearLord": "SATURN",
     "yearLordCandidates": [
       {
+        "aspectsLagna": false,
         "body": "SUN",
         "office": "MunthaLord",
-        "score": 3.5,
+        "score": 12.612776,
         "winner": false
       },
       {
-        "body": "JUPITER",
-        "office": "LagnaLord",
-        "score": 22,
+        "aspectsLagna": true,
+        "body": "SATURN",
+        "office": "BirthLagnaLord",
+        "score": 9.265492,
         "winner": true
       },
       {
-        "body": "MARS",
-        "office": "TithiLord",
-        "score": 17,
+        "aspectsLagna": false,
+        "body": "JUPITER",
+        "office": "LagnaLord",
+        "score": 12.509147,
         "winner": false
       },
       {
+        "aspectsLagna": true,
         "body": "SATURN",
-        "office": "WeekdayLord",
-        "score": 14.5,
+        "office": "TriRashiLord",
+        "score": 9.265492,
         "winner": false
       },
       {
-        "body": "SUN",
-        "office": "TriRashiLord",
-        "score": 3.5,
+        "aspectsLagna": true,
+        "body": "MOON",
+        "office": "DinaRatriLord",
+        "score": 12.258253,
         "winner": false
       }
-    ]
+    ],
+    "yearLordReason": "The Moon comes first, but it does not take the year. The next in strength that aspects the lagna of the year does."
   }
 }

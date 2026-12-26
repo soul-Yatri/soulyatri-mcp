@@ -27,6 +27,12 @@ The Moon stays in Pisces in both charts. The ascendant changes from Capricorn to
 
 In both D1 and D9, find the entry where `planet` equals `Moon`. The D1 Moon is in Revati, pada 4. The Nakshatra and pada come from the birth longitude in `planets`.
 
+## Why can two dasha systems start with different planets?
+
+In this chart, `dashas.vimshottari.birthLord` is Mercury and `dashas.ashtottari.birthLord` is Rahu. These are results from different systems. Name the system with each date and check its own time intervals. The Moon’s nakshatra lord alone cannot verify both.
+
+The [full chart](mumbai-full.json) is the 26 December 2026 export. It replaces an older export that listed Venus for the Ashtottari starting period. The chart’s annual return stays fixed to 2026. To compare with a fresh calculation using only the fictional inputs, run `node verify-kundali.mjs --live` from the repository root.
+
 ## Which Vimshottari periods contain 17 December 2026 at 00:00 UTC?
 
 Read `dashas.vimshottari.periods` in the full export. Select the period whose start is at or before the comparison instant and whose end is after it. Repeat inside its `sub` array for each level.

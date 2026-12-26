@@ -90,5 +90,25 @@ if (process.argv.includes('--live')) {
   check(result)
   assert.deepEqual(result.ascendant, saved.ascendant)
   assert.deepEqual(result.planets, saved.planets)
-  console.log('Live API matched all nine planet records and the ascendant. Verified the 17 section names.')
+  // The annual return changes with the reference year. All other sections
+  // should agree even after the year in the archived example has passed.
+  const sections = Object.keys(guide.sections)
+  const calculated = await request({
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ...sample, sections }),
+  })
+  assert.deepEqual(calculated.about.missingSections, [])
+  assert.deepEqual(calculated.about.citation, result.about.citation)
+  let checked = 0
+  for (const key of sections) {
+    assert.ok(calculated[key] != null, 'Missing section: ' + key)
+    if (key === 'varshaphala' && calculated[key].year !== full[key].year) {
+      assert.ok(Number.isInteger(calculated[key].year) && calculated[key].year > full[key].year)
+      console.log('Annual chart has advanced beyond the saved example. Skipping that comparison.')
+      continue
+    }
+    assert.deepEqual(calculated[key], full[key], 'The live and saved charts differ in ' + key)
+    checked++
+  }
+  console.log('Live API matched the compact chart and ' + checked + ' full chart sections.')
 }

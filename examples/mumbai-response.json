@@ -168,7 +168,7 @@
   "about": {
     "format": "soul-yatri-readable-chart-v1",
     "description": "Selected sections of a Soul Yatri Jyotish chart",
-    "generatedAt": "2026-12-17T05:31:17.857Z",
+    "generatedAt": "2026-12-26T10:40:20.992Z",
     "engineBuild": "soul-yatri-compute",
     "conventions": {
       "zodiac": "Sidereal, ayanamsa LAHIRI",
@@ -189,7 +189,8 @@
     "missingSections": [],
     "citation": {
       "title": "Soul Yatri Jyotish",
-      "url": "https://www.soulyatri.com/kundali-json"
+      "url": "https://www.soulyatri.com/kundali-json",
+      "text": "Source: Soul Yatri, Kundali JSON calculator: https://www.soulyatri.com/kundali-json"
     },
     "attribution": "Calculated by Soul Yatri Jyotish • https://www.soulyatri.com/kundali-json",
     "license": {
