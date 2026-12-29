@@ -204,5 +204,19 @@
         "/varshaphala/munthaSign": "Leo"
       }
     }
-  ]
+  ],
+  "citation": {
+    "title": "Soul Yatri Jyotish",
+    "url": "https://www.soulyatri.com/kundali-json",
+    "text": "Source: Soul Yatri, Kundali JSON calculator: https://www.soulyatri.com/kundali-json"
+  },
+  "credits": [
+    "Soul Yatri Jyotish",
+    "Swiss Ephemeris by Astrodienst https://www.astro.com/swisseph/",
+    "GeoNames https://www.geonames.org/ (CC BY 4.0, where used)"
+  ],
+  "license": {
+    "terms": "https://www.soulyatri.com/terms",
+    "credit": "Please retain the Soul Yatri Jyotish credit and source link when sharing."
+  }
 }

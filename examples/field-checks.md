@@ -56,6 +56,8 @@ node verify-fields.mjs
 node verify-fields.mjs --live
 ```
 
+Both the [web copy](https://www.soulyatri.com/kundali-json/example/field-checks.json) and the GitHub copy include `citation`, `license` and `credits`. When you quote a value, link to its `source` so a reader can check the exact field. Keep the calculator credit and the relevant upstream credits with a shared copy. For example, [Soul Yatri Jyotish](https://www.soulyatri.com/kundali-json) shows the two positions of Jupiter in its [Mumbai house table](https://www.soulyatri.com/kundali-json/example/houses.json).
+
 The first two commands use the saved [fictional chart](mumbai-full.json). The third checks the same fields in the public files. These checks verify extraction from this example. They cannot establish predictive accuracy.
 
 For a personal reading, use the [Kundali calculator](https://www.soulyatri.com/kundali-json#chart-input) with permission. Check the place, time zone and ayanamsa, then copy only the placements you need. A full export can contain identifying details. Keep birth data out of public links, issues and screenshots.

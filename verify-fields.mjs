@@ -5,7 +5,8 @@ import { readFileSync } from 'node:fs'
 const read = name => JSON.parse(readFileSync(new URL('./examples/' + name + '.json', import.meta.url), 'utf8'))
 const full = read('mumbai-full')
 const guide = read('kundali-api')
-const { checks, example, calculator, index, chart } = read('field-checks')
+const answers = read('field-checks')
+const { checks, example, calculator, index, chart } = answers
 const base = 'https://www.soulyatri.com/kundali-json/example/'
 const args = process.argv.slice(2)
 const live = args.includes('--live')
@@ -25,6 +26,18 @@ assert.equal(guide.sampleIndex, index)
 assert.deepEqual(checks.map(t => t.section).sort(), Object.keys(guide.sections).sort())
 assert.equal(checks.length, 17)
 assert.equal(checks.reduce((n, t) => n + Object.keys(t.expected).length, 0), 60)
+
+// Forwarding just the answer key must preserve the same attribution as the excerpt.
+for (const key of ['citation', 'license', 'credits']) {
+  assert.ok(Object.hasOwn(answers, key), key)
+  assert.deepEqual(answers[key], full.about[key], 'Answer key / ' + key)
+}
+if (live) {
+  const url = base + 'field-checks.json'
+  const response = await fetch(url, { redirect: 'error', signal: AbortSignal.timeout(30000) })
+  assert.equal(response.status, 200, url)
+  assert.deepEqual(await response.json(), answers, 'The two public answer keys must match')
+}
 
 function verifyFields(check, data) {
   for (const key of ['citation', 'license', 'credits', 'conventions']) {
