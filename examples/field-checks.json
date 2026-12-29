@@ -1,0 +1,208 @@
+{
+  "example": "Fictional Mumbai Kundali, 15 August 1995, 18:30 IST. Lahiri ayanamsa, true nodes.",
+  "method": "Each source is a GET link to one fixed example. The keys in expected are JSON Pointers into the response. Array indices start at zero and apply only to this saved chart.",
+  "index": "https://www.soulyatri.com/kundali-json/example/index.json",
+  "chart": "https://raw.githubusercontent.com/soul-Yatri/soulyatri-mcp/main/examples/mumbai-full.json",
+  "calculator": "https://www.soulyatri.com/kundali-json",
+  "checks": [
+    {
+      "section": "ascendant",
+      "question": "What is the rising sign and how far into it is the ascendant?",
+      "hi": "लग्न किस राशि में कितने अंश पर है?",
+      "source": "https://www.soulyatri.com/kundali-json/example/ascendant.json",
+      "expected": {
+        "/ascendant/sign": "Capricorn",
+        "/ascendant/degreeInSign": "19°02'08\"",
+        "/ascendant/longitudeDms": "289°02'08\""
+      }
+    },
+    {
+      "section": "planets",
+      "question": "Which nakshatra and pada contain the Moon?",
+      "hi": "चंद्रमा किस नक्षत्र और चरण में है?",
+      "source": "https://www.soulyatri.com/kundali-json/example/planets.json",
+      "expected": {
+        "/planets/1/planet": "Moon",
+        "/planets/1/nakshatra": "Revati",
+        "/planets/1/pada": 4,
+        "/planets/1/sign": "Pisces",
+        "/planets/1/house": 3
+      }
+    },
+    {
+      "section": "houses",
+      "question": "In which house does Jupiter appear in the Rashi, Sripati and Placidus tables?",
+      "hi": "राशि कुंडली, श्रीपति और प्लासिडस की तालिकाओं में बृहस्पति किस भाव में है?",
+      "source": "https://www.soulyatri.com/kundali-json/example/houses.json",
+      "expected": {
+        "/houses/bhavaChalit/SRIPATI/grahas/5/body": "JUPITER",
+        "/houses/bhavaChalit/SRIPATI/grahas/5/rasiBhava": 11,
+        "/houses/bhavaChalit/SRIPATI/grahas/5/chalitBhava": 10,
+        "/houses/bhavaChalit/SRIPATI/grahas/5/sign": "Scorpio",
+        "/houses/bhavaChalit/PLACIDUS/grahas/5/body": "JUPITER",
+        "/houses/bhavaChalit/PLACIDUS/grahas/5/chalitBhava": 10
+      }
+    },
+    {
+      "section": "panchanga",
+      "question": "What were the weekday, lunar fortnight and tithi at birth?",
+      "hi": "जन्म का वार, पक्ष और तिथि क्या थी?",
+      "source": "https://www.soulyatri.com/kundali-json/example/panchanga.json",
+      "expected": {
+        "/panchanga/weekday": "Tuesday",
+        "/panchanga/tithi/paksha": "KRISHNA",
+        "/panchanga/tithi/name": "Shashthi"
+      }
+    },
+    {
+      "section": "divisionalCharts",
+      "question": "Where is the Moon relative to the Navamsa ascendant?",
+      "hi": "नवांश लग्न से चंद्रमा किस भाव में है?",
+      "source": "https://www.soulyatri.com/kundali-json/example/D9.json",
+      "expected": {
+        "/divisionalCharts/D9/ascendant": "Gemini",
+        "/divisionalCharts/D9/planets/1/planet": "Moon",
+        "/divisionalCharts/D9/planets/1/sign": "Pisces",
+        "/divisionalCharts/D9/planets/1/houseFromVargaLagna": 10
+      }
+    },
+    {
+      "section": "ashtakavarga",
+      "question": "How many Sarvashtakavarga bindus belong to Taurus, and how many across all signs?",
+      "hi": "सर्वाष्टकवर्ग में वृषभ के कितने बिंदु हैं? सभी राशियों का कुल योग कितना है?",
+      "source": "https://www.soulyatri.com/kundali-json/example/ashtakavarga.json",
+      "expected": {
+        "/ashtakavarga/sarvashtakavarga/binduBySign/Taurus": 35,
+        "/ashtakavarga/sarvashtakavarga/total": 337
+      }
+    },
+    {
+      "section": "shadBala",
+      "question": "Which has more Rupas, the Sun or Saturn? Which has the higher ratio to its own threshold?",
+      "hi": "सूर्य और शनि में किसका षड्बल रूपों में ज़्यादा है? अपने न्यूनतम मान के हिसाब से किसका अनुपात ज़्यादा है?",
+      "source": "https://www.soulyatri.com/kundali-json/example/shadBala.json",
+      "expected": {
+        "/shadBala/grahas/Sun/totalRupas": 6.553,
+        "/shadBala/grahas/Sun/requiredRupas": 6.5,
+        "/shadBala/grahas/Sun/strengthRatio": 1.008,
+        "/shadBala/grahas/Saturn/totalRupas": 5.818,
+        "/shadBala/grahas/Saturn/requiredRupas": 5,
+        "/shadBala/grahas/Saturn/strengthRatio": 1.164
+      }
+    },
+    {
+      "section": "vimshopakaBala",
+      "question": "What are the Vimshopaka Bala scores for Saturn and the Sun?",
+      "hi": "विंशोपक बल में शनि और सूर्य को कितने अंक मिले?",
+      "source": "https://www.soulyatri.com/kundali-json/example/vimshopakaBala.json",
+      "expected": {
+        "/vimshopakaBala/Saturn": 14.6,
+        "/vimshopakaBala/Sun": 10.3
+      }
+    },
+    {
+      "section": "kp",
+      "question": "What are the star lord and sub-lord of cusp 1, and which house system is used?",
+      "hi": "पहले कस्प के नक्षत्र स्वामी और उपस्वामी कौन हैं? भाव किस पद्धति से निकले हैं?",
+      "source": "https://www.soulyatri.com/kundali-json/example/kp.json",
+      "expected": {
+        "/kp/cuspSystem": "placidus",
+        "/kp/ayanamsa": "LAHIRI",
+        "/kp/cusps/0/house": 1,
+        "/kp/cusps/0/starLord": "Moon",
+        "/kp/cusps/0/subLord": "Mercury"
+      }
+    },
+    {
+      "section": "yogas",
+      "question": "How many yogas did the engine list, and which planets appear in its first entry?",
+      "hi": "गणना में कितने योग मिले और पहले योग में कौन से ग्रह हैं?",
+      "source": "https://www.soulyatri.com/kundali-json/example/yogas.json",
+      "expected": {
+        "/yogas/count": 8,
+        "/yogas/list/0/name": "Adhi Yoga (from Lagna)",
+        "/yogas/list/0/planets": [
+          "Venus",
+          "Mercury"
+        ]
+      }
+    },
+    {
+      "section": "dashas",
+      "question": "Which three Vimshottari lords cover 1 January 2026 at 00:00 UTC? When does the third period end?",
+      "hi": "1 जनवरी 2026 को 00:00 UTC पर किसकी महादशा, अंतर्दशा और प्रत्यंतर दशा है? प्रत्यंतर दशा कब ख़त्म होती है?",
+      "source": "https://www.soulyatri.com/kundali-json/example/vimshottari.json",
+      "expected": {
+        "/dashas/vimshottari/periods/3/lord": "Sun",
+        "/dashas/vimshottari/periods/3/sub/4/lord": "Jupiter",
+        "/dashas/vimshottari/periods/3/sub/4/sub/2/lord": "Mercury",
+        "/dashas/vimshottari/periods/3/sub/4/sub/2/end": "2026-01-27T00:27:55.198Z"
+      }
+    },
+    {
+      "section": "specialLagnas",
+      "question": "Which signs contain Arudha Lagna and Upapada Lagna?",
+      "hi": "आरूढ़ लग्न और उपपद लग्न किन राशियों में हैं?",
+      "source": "https://www.soulyatri.com/kundali-json/example/specialLagnas.json",
+      "expected": {
+        "/specialLagnas/AL/sign": "Pisces",
+        "/specialLagnas/UL/sign": "Libra"
+      }
+    },
+    {
+      "section": "jaimini",
+      "question": "Which planet is the Atmakaraka, and how many chara karakas does this example use?",
+      "hi": "आत्मकारक ग्रह कौन है और यहाँ कितने चर कारक लिए गए हैं?",
+      "source": "https://www.soulyatri.com/kundali-json/example/jaimini.json",
+      "expected": {
+        "/jaimini/charaKarakaScheme": "8",
+        "/jaimini/charaKarakas/0/karaka": "AK",
+        "/jaimini/charaKarakas/0/planet": "Saturn"
+      }
+    },
+    {
+      "section": "upagrahas",
+      "question": "Where is Gulika within its sign?",
+      "hi": "गुलिक किस राशि में कितने अंश पर है?",
+      "source": "https://www.soulyatri.com/kundali-json/example/upagrahas.json",
+      "expected": {
+        "/upagrahas/0/name": "Gulika/Maandi",
+        "/upagrahas/0/sign": "Libra",
+        "/upagrahas/0/degreeInSignDms": "26°35'35\""
+      }
+    },
+    {
+      "section": "bhriguBindu",
+      "question": "What is the longitude of Bhrigu Bindu, and which sign contains it?",
+      "hi": "भृगु बिंदु का निरयण देशांतर कितना है और यह किस राशि में है?",
+      "source": "https://www.soulyatri.com/kundali-json/example/bhriguBindu.json",
+      "expected": {
+        "/bhriguBindu/longitude": 272.072836,
+        "/bhriguBindu/sign": "Capricorn",
+        "/bhriguBindu/degreeInSignDms": "2°04'22\""
+      }
+    },
+    {
+      "section": "avasthas",
+      "question": "Which Baladi and Jagradi states are recorded for the Sun?",
+      "hi": "सूर्य की बालादि और जाग्रदादि अवस्थाएँ क्या हैं?",
+      "source": "https://www.soulyatri.com/kundali-json/example/avasthas.json",
+      "expected": {
+        "/avasthas/grahas/0/body": "SUN",
+        "/avasthas/grahas/0/baladi/state": "BALA",
+        "/avasthas/grahas/0/jagradi/state": "SWAPNA"
+      }
+    },
+    {
+      "section": "varshaphala",
+      "question": "For which year is the annual chart saved? What is the solar return time in UTC?",
+      "hi": "वर्षफल किस साल का है और वर्ष प्रवेश का समय UTC में क्या है?",
+      "source": "https://www.soulyatri.com/kundali-json/example/varshaphala.json",
+      "expected": {
+        "/varshaphala/year": 2026,
+        "/varshaphala/solarReturnUtc": "2026-08-15T11:32:06.892Z",
+        "/varshaphala/munthaSign": "Leo"
+      }
+    }
+  ]
+}

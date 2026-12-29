@@ -8,7 +8,7 @@ This repository contains installable client configurations and a Claude Code plu
 **Transport** — Streamable HTTP with OAuth sign-in  
 [Documentation](https://mcp.soulyatri.com/docs) · [Tool catalog](https://mcp.soulyatri.com/manifest.json) · [Privacy](https://www.soulyatri.com/privacy) · [Terms](https://www.soulyatri.com/terms)
 
-[Explore a fictional Kundali](examples/mumbai.md) · [Full chart JSON](examples/mumbai-full.json) · [17 calculation sections](examples/kundali-api.json)
+[Explore a fictional Kundali](examples/mumbai.md) · [Full chart JSON](examples/mumbai-full.json) · [17 calculation sections](examples/kundali-api.json) · [Check a chat answer](examples/field-checks.md)
 
 ## Connect
 
@@ -67,6 +67,8 @@ For a chart you actually computed, a source line could read “Calculated with [
 
 ## Read a Kundali without an MCP connection
 
+For a single question, share one small file from the [public chart index](https://www.soulyatri.com/kundali-json/example/index.json). Start with [D9 Navamsa](https://www.soulyatri.com/kundali-json/example/D9.json) or [planetary strength](https://www.soulyatri.com/kundali-json/example/shadBala.json). The [English and Hindi questions](examples/field-checks.md) include a [machine-readable answer key](examples/field-checks.json) covering all 17 sections. These links always open the fictional example.
+
 For an ordinary chat, open the [saved Mumbai chart](examples/mumbai-response.json) or share the [raw JSON](https://raw.githubusercontent.com/soul-Yatri/soulyatri-mcp/main/examples/mumbai-response.json). If the assistant cannot open links, paste the sample into the chat.
 
 > Read only the supplied chart. Which sign is rising? Find the Moon in the planets array. Report its sign, house, nakshatra and pada. Quote the fields behind your answer and identify the source in about.citation. Does this file contain dasha dates?
@@ -84,6 +86,8 @@ curl --fail --silent --show-error --json @examples/mumbai-request.json https://w
 ```
 
 For a full export omit `sections`. For a smaller response choose only what you need. For instance, request `divisionalCharts` and compare the Moon in D1 and D9. It stays in Pisces while its whole-sign house changes from 3 to 10. Check `about.sectionsUnavailable` and `about.missingSections` before interpreting incomplete output.
+
+Run `node verify-fields.mjs houses` to check Jupiter’s house against the saved file. Omit `houses` for all 60 field checks. Add `--live` to read the corresponding public example files.
 
 Run `node verify-kundali.mjs` offline to check the saved example. Add `--live` to compare it with the public API using only the fixed Mumbai request. No login or credentials are needed for this HTTP example. The hosted MCP connection uses OAuth.
 

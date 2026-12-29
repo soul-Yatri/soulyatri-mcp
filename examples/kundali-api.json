@@ -41,5 +41,7 @@
   "privacy": "Do not send personal details as query parameters. Check the resolved place and time zone. Redact personal inputs before sharing.",
   "citation": "Use about.citation from the calculation. For the fixed sample identify it as an example.",
   "fullExample": "https://raw.githubusercontent.com/soul-Yatri/soulyatri-mcp/main/examples/mumbai-full.json",
-  "workedExample": "https://raw.githubusercontent.com/soul-Yatri/soulyatri-mcp/main/examples/mumbai.md"
+  "workedExample": "https://raw.githubusercontent.com/soul-Yatri/soulyatri-mcp/main/examples/mumbai.md",
+  "sampleIndex": "https://www.soulyatri.com/kundali-json/example/index.json",
+  "fieldChecks": "https://raw.githubusercontent.com/soul-Yatri/soulyatri-mcp/main/examples/field-checks.json"
 }
